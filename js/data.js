@@ -34,12 +34,25 @@ function image(filename, folder) {
   return './images/' + folder + '/' + filename;
 }
 
+function researchInterests(row) {
+  const shared = row.interests ?? row.interests_en ?? row.interests_ko ?? [];
+  const en = row.interests_en ?? shared;
+  const ko = row.interests_ko ?? shared;
+  for (const list of [en, ko]) {
+    check(Array.isArray(list) && list.every(topic => typeof topic === 'string' && topic.trim()),
+      'Use an array of non-empty research interests');
+  }
+  check(en.length === ko.length, 'Match each English research interest with a Korean one');
+  return en.map((topic, index) => [text(topic), text(ko[index])]);
+}
+
 function member(row) {
   const papers = row.papers ?? [];
   check(Array.isArray(papers), 'papers must be an array of IDs');
   return {
     name: bilingual(row, 'name'),
     role: bilingual(row, 'position'),
+    interests: researchInterests(row),
     research: bilingual(row, 'research', ''),
     photo: row.photo ? image(row.photo, 'members') : '',
     papers: papers.map(slug)

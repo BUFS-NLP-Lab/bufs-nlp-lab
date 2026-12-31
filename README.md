@@ -4,30 +4,31 @@
 
 ## Update the site on GitHub · 홈페이지 수정하기
 
-| To change | 수정할 내용 | File |
-| --- | --- | --- |
-| Current members | 현 구성원 | [members.json](data/members.json) |
-| Alumni | 졸업생 | [alumni.json](data/alumni.json) |
-| Publications | 논문 | [publications.json](data/publications.json) |
-| Projects | 연구 과제 | [projects.json](data/projects.json) |
-| Homepage news | 연구실 소식 | [news.json](data/news.json) |
-| Gallery | 갤러리 | [gallery.json](data/gallery.json) |
+| Content | 항목 | File · 파일 | Example · 예시 |
+| --- | --- | --- | --- |
+| Current members | 현 구성원 | [members.json](data/members.json) | [JSON](#members) |
+| Alumni | 졸업생 | [alumni.json](data/alumni.json) | [JSON](#alumni) |
+| Publications | 논문 | [publications.json](data/publications.json) | [JSON](#publications) |
+| Projects | 연구 과제 | [projects.json](data/projects.json) | [JSON](#projects) |
+| Homepage news | 연구실 소식 | [news.json](data/news.json) | [JSON](#news) |
+| Gallery | 갤러리 | [gallery.json](data/gallery.json) | [JSON](#gallery) |
+| Site design | 디자인 | [style.css](css/style.css) | [CSS](#styles) |
 
-1. Open a file above and click the pencil. Copy an entry inside the outer `[ ]` and edit the copy. Separate entries with a comma. Leave the last entry without a trailing comma.
-2. Select **Commit changes**. Choose a new branch, open a pull request and ask a lab member to review the names, links and translations.
-3. Merge the pull request into `main`. GitHub Pages publishes the updated files automatically once Pages is enabled. Check both languages on the website.
+1. Open the file and click the pencil. Copy the example object **inside the outer `[ ]`** and replace the example text. If the file contains `[]`, paste between the brackets. Separate entries with a comma and leave the last one without a trailing comma.
+2. Select **Commit changes**. For a review, choose a new branch, open a pull request and ask a lab member to check the names, links and translations.
+3. Changes to `main` automatically publish to [the lab website](https://bufs-nlp-lab.github.io/bufs-nlp-lab/). Check both languages after deployment.
 
-1. 위 표에서 파일을 선택하고 연필 아이콘을 누르세요. 바깥쪽 `[ ]` 안에서 기존 항목 하나를 복사한 뒤 내용을 수정하세요. 항목 사이에만 쉼표를 넣으세요.
-2. **Commit changes**에서 새 브랜치를 만들고 풀 리퀘스트를 여세요. 연구실 동료에게 이름, 링크, 번역 검토를 요청하세요.
-3. `main`에 병합하면 GitHub Pages 설정이 완료된 사이트에 변경 사항이 자동으로 반영됩니다. 홈페이지에서 두 언어를 모두 확인하세요.
+1. 파일을 열고 연필 아이콘을 누르세요. **바깥쪽 `[ ]` 안에** 예시를 붙여 넣고 내용을 수정하세요. 파일에 `[]`만 있어도 두 괄호 사이에 붙여 넣습니다. 항목 사이에만 쉼표를 넣으세요.
+2. **Commit changes**를 선택하세요. 검토가 필요하면 새 브랜치에서 풀 리퀘스트를 열고 연구실 동료에게 이름, 링크, 번역 확인을 요청하세요.
+3. `main`에 반영되면 [연구실 홈페이지](https://bufs-nlp-lab.github.io/bufs-nlp-lab/)가 자동으로 업데이트됩니다. 배포 후 한국어와 영어 화면을 모두 확인하세요.
 
-Use public information and photos approved for publication. Treat the full commit history as public. 공개에 동의한 정보와 사진만 올리세요. 이전 커밋에도 기록이 남습니다.
+Only publish approved information and photos. The full commit history is public. 공개에 동의한 정보와 사진만 올리세요. 이전 커밋도 공개됩니다.
 
-## Add a member · 구성원 추가
+<a id="members"></a>
 
-Copy Dave’s entry in [members.json](data/members.json) or adapt this example. Keep Dave first. Add only the new person's paper IDs. Leave `papers` empty if there are none.
+## Current members · 현 구성원
 
-[구성원 파일](data/members.json)의 첫 번째 항목은 그대로 두고 아래 예시를 수정해 추가하세요. 본인이 참여한 논문의 `id`만 `papers`에 기입하세요. 논문이 없으면 `[]`로 두세요.
+[members.json](data/members.json)
 
 ```json
 {
@@ -35,22 +36,65 @@ Copy Dave’s entry in [members.json](data/members.json) or adapt this example. 
   "name_ko": "한글 이름",
   "position_en": "Undergraduate Researcher",
   "position_ko": "학부연구생",
-  "research_en": "Describe your current research in one or two sentences.",
-  "research_ko": "현재 연구 주제를 한두 문장으로 소개하세요.",
+  "interests_en": [
+    "Natural language processing",
+    "Machine translation"
+  ],
+  "interests_ko": [
+    "자연어처리",
+    "기계 번역"
+  ],
+  "research_en": "Describe your research in one or two sentences.",
+  "research_ko": "현재 연구를 한두 문장으로 소개하세요.",
   "photo": "",
   "papers": []
 }
 ```
 
-For a portrait, upload a file to [images/members](images/members) and enter just its filename in `photo`. Move the profile to [alumni.json](data/alumni.json) upon graduation and update the position.
+Keep Dave’s entry first. Add one topic per line to `interests_en` and its translation in the same position in `interests_ko`. Leave both lists empty (`[]`) to hide the section. Use `interests` alone for topics that read the same in both languages.
 
-프로필 사진은 [images/members](images/members)에 올리고 `photo`에 파일명만 입력하세요. 졸업할 때는 해당 항목을 [alumni.json](data/alumni.json)으로 옮기고 소속 정보를 수정하세요.
+데이브의 프로필은 첫 번째에 유지하세요. `interests_en`과 `interests_ko`에 관심 연구 분야를 같은 순서로 한 줄에 하나씩 적으세요. 두 목록을 모두 `[]`로 두면 이 항목은 표시되지 않습니다. 영문과 국문이 같으면 `interests`만 사용해도 됩니다.
 
-## Add a paper · 논문 추가
+Use `research_en` and `research_ko` for a short description. Put the IDs of papers you coauthored in `papers`, for example `["example-paper-2026"]`. Upload a portrait to [images/members](images/members) and use only the filename in `photo`.
 
-Add a record to [publications.json](data/publications.json). Use a unique, stable `id` starting with a lowercase letter and containing only lowercase letters, digits and hyphens. Papers are grouped automatically by year, in file order within each year. For a journal article set `type` to `journal`.
+연구 소개는 `research_en`과 `research_ko`에 작성하세요. `papers`에는 본인이 참여한 논문의 `id`만 입력하세요. 사진은 [images/members](images/members)에 올리고 `photo`에 파일명만 적으세요.
 
-[논문 파일](data/publications.json)에 아래 형식으로 항목을 추가하세요. 영문 소문자로 시작하고 소문자, 숫자, 하이픈만 포함하는 고유한 `id`를 정하세요. 연도별로 자동 분류되고 같은 연도에서는 파일에 적힌 순서대로 표시됩니다. 학술지 논문은 `type`을 `journal`로 설정하세요.
+<a id="alumni"></a>
+
+## Alumni · 졸업생
+
+[alumni.json](data/alumni.json)
+
+```json
+{
+  "name_en": "Your name",
+  "name_ko": "한글 이름",
+  "position_en": "Graduate, Class of 2026",
+  "position_ko": "2026년 졸업",
+  "interests_en": [
+    "Natural language processing",
+    "Machine translation"
+  ],
+  "interests_ko": [
+    "자연어처리",
+    "기계 번역"
+  ],
+  "research_en": "",
+  "research_ko": "",
+  "photo": "",
+  "papers": []
+}
+```
+
+Move the existing profile from `members.json` to `alumni.json` in the same change. Update the position and retain the member’s research details and paper IDs.
+
+졸업한 구성원의 프로필을 `members.json`에서 `alumni.json`으로 옮기고 두 파일을 함께 반영하세요. 직위는 졸업 정보로 바꾸고 연구 소개와 논문 목록은 유지하세요.
+
+<a id="publications"></a>
+
+## Publications · 논문
+
+[publications.json](data/publications.json)
 
 ```json
 {
@@ -60,21 +104,113 @@ Add a record to [publications.json](data/publications.json). Use a unique, stabl
   "venue": "HCLT",
   "title_en": "English title",
   "title_ko": "한국어 제목",
-  "authors_en": ["First Author", "Pum-Mo Ryu"],
-  "authors_ko": ["제1저자", "류법모"],
-  "url": ""
+  "authors_en": [
+    "First Author",
+    "Pum-Mo Ryu"
+  ],
+  "authors_ko": [
+    "제1저자",
+    "류법모"
+  ],
+  "event_en": "Conference name",
+  "event_ko": "학술대회명",
+  "date_en": "October 2026",
+  "date_ko": "2026년 10월",
+  "pages": "",
+  "url": "",
+  "summary_en": "",
+  "summary_ko": ""
 }
 ```
 
-Use `title` or `authors` without a language suffix when both versions are identical. Add `event_en`, `event_ko`, `pages`, `volume`, `issue`, `pdf_url` or `award` when applicable. Use an HTTPS link to the paper in `url`. Add the same ID to each relevant profile, for example `"papers": ["example-paper-2026"]`.
+Use a unique, stable `id` beginning with a lowercase letter and containing only lowercase letters, numbers and hyphens. The site groups papers by year and keeps the file order within each year. Choose `conference` or `journal`. For a journal, add `volume` and `issue` when available.
 
-두 언어에 같은 제목이나 저자 명단을 사용하면 `title` 또는 `authors`로 한 번만 작성해도 됩니다. 논문 링크는 `url`에 입력하세요. 구성원 프로필에 논문을 표시하려면 같은 `id`를 해당 구성원의 `papers`에 추가하세요.
+영문 소문자로 시작하고 소문자, 숫자, 하이픈만 포함하는 고유한 `id`를 사용하세요. 논문은 연도별로 분류되며 같은 연도 안에서는 파일에 적힌 순서대로 표시됩니다. 학술대회 논문은 `conference`, 학술지 논문은 `journal`로 지정하세요. 학술지의 권과 호는 `volume`과 `issue`에 적으세요.
 
-## News, projects and photos · 소식, 연구 과제, 사진
+If both languages share a title or author list, use `title` or `authors` once. Add the paper link in `url`, a direct PDF link in `pdf_url`, and `"award": true` for an Outstanding Paper Award. Add the paper ID to each author’s member profile.
 
-- News uses `YYYY-MM` and sorts newest first. Use a target like `publications/2026`, `publications/chatbot` or `projects/bootcamp` to link to a year, paper or project. 소식은 최신순으로 표시됩니다. `target`에 연결할 페이지와 연도 또는 항목의 ID를 적으세요.
-- Copy an existing project and change its ID, period, title, description, partner and link. 연구 과제는 기존 항목을 복사해 ID, 기간, 제목, 설명, 협력 기관과 링크를 수정하세요.
-- Upload approved photos to [images/gallery](images/gallery). Add an entry such as `{"file":"seminar.webp","caption_en":"Lab seminar","caption_ko":"연구실 세미나"}` to [gallery.json](data/gallery.json). 사진을 올린 뒤 파일명과 설명을 추가하세요. 사진이 없으면 `[]`로 두세요.
+제목이나 저자 명단이 두 언어에서 같으면 `title` 또는 `authors`로 한 번만 작성하세요. 논문 링크는 `url`, PDF 링크는 `pdf_url`에 입력하세요. 우수논문상 수상작에는 `"award": true`를 추가하세요. 참여한 구성원의 프로필에도 논문 ID를 추가하세요.
+
+<a id="projects"></a>
+
+## Projects · 연구 과제
+
+[projects.json](data/projects.json)
+
+```json
+{
+  "id": "example-project",
+  "period": "2026.03 – 2026.12",
+  "title_en": "Project title",
+  "title_ko": "연구 과제명",
+  "description_en": "Describe the project.",
+  "description_ko": "과제 내용을 소개하세요.",
+  "partner_en": "Partner organization",
+  "partner_ko": "협력 기관",
+  "url": "",
+  "url_type": "project"
+}
+```
+
+Use the same ID rules as for papers. Use `"url_type": "news"` if the link goes to university news. Leave the URL empty if there is no public link.
+
+논문과 같은 규칙으로 과제 ID를 작성하세요. 학교 소식으로 연결되면 `"url_type": "news"`로 설정하세요. 공개 링크가 없으면 `url`을 비워 두세요.
+
+<a id="news"></a>
+
+## Homepage news · 연구실 소식
+
+[news.json](data/news.json)
+
+```json
+{
+  "date": "2026-10",
+  "title_en": "Two papers at HCLT 2026",
+  "title_ko": "HCLT 2026 논문 2편 발표",
+  "text_en": "explore Korean handwriting recognition.",
+  "text_ko": "— 한국어 필기체 인식 연구를 소개했습니다.",
+  "target": "publications/2026"
+}
+```
+
+Use `YYYY-MM`. The newest entry appears first. The site places the title and text on the same line. Use `target` for a year, paper ID or project ID, such as `publications/2026`, `publications/chatbot` or `projects/bootcamp`. Leave it empty for plain text.
+
+날짜는 `YYYY-MM` 형식이며 최신순으로 표시됩니다. 제목과 본문은 이어서 표시됩니다. `target`에는 연도별 논문 목록이나 개별 논문, 과제의 경로를 입력하세요. 링크가 필요 없으면 비워 두세요.
+
+<a id="gallery"></a>
+
+## Gallery · 갤러리
+
+[gallery.json](data/gallery.json)
+
+```json
+{
+  "file": "seminar.webp",
+  "caption_en": "Lab seminar",
+  "caption_ko": "연구실 세미나"
+}
+```
+
+Upload approved photos to [images/gallery](images/gallery) and enter the exact filename in `file`. Photos and portraits support JPG, PNG, WebP and AVIF. Use letters A–Z, numbers, hyphens and underscores in the filename before the extension.
+
+공개 동의를 받은 사진을 [images/gallery](images/gallery)에 올리고 `file`에 확장자를 포함한 파일명을 정확히 적으세요. 갤러리와 프로필에는 JPG, PNG, WebP, AVIF 형식을 사용할 수 있습니다. 확장자 앞에는 영문자, 숫자, 하이픈, 밑줄만 사용하세요.
+
+<a id="styles"></a>
+
+## Site design · 디자인
+
+[style.css](css/style.css) groups rules by section. Search for `Colors, page width and base styles` to edit the palette or `Member profiles and selected publications` for profile layout. Change the value in the existing rule.
+
+[스타일시트](css/style.css)에서 색상은 `Colors, page width and base styles`, 구성원 배치는 `Member profiles and selected publications`를 검색해 해당 설정값을 수정하세요.
+
+```css
+.member-interests ul {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+```
 
 ## Preview and checks · 미리 보기 및 검사
 

@@ -109,21 +109,65 @@ function gallery(){
  ).join('')+'</div>';
 }
 
-function members(list=labMembers){
- if(!list.length)return emptyPanel('No member profiles yet.','아직 등록된 구성원이 없습니다.');
- const profiles=list.map(member=>{
-  const photo=member.photo?'<img class="portrait" loading="lazy" alt="" src="'+member.photo+'">':'';
-  const works=member.papers.map(id=>papers.find(p=>p.id===id)).filter(Boolean);
-  const citations=works.map(p=>'<li>'+go('publications/'+p.id,pair(...p.name))+'<span class="work-source">'+p.venue+' '+p.year+(p.award?' <span class="work-award">'+pair('Outstanding Paper Award','우수논문상')+'</span>':'')+'</span></li>').join('');
-  return '<article class="split member-profile"><header>'+photo+'<h2>'+pair(...member.name)+'</h2><p class="other-name">'+pair('<span lang="ko">'+member.name[1]+'</span>','<span lang="en">'+member.name[0]+'</span>')+'</p><p class="member-role">'+pair(...member.role)+'</p></header>'+
-   '<div class="profile-text">'+(member.research[0]?'<h3>'+pair('Research','연구 소개')+'</h3><p>'+pair(...member.research)+'</p>':'')+
-   (works.length?'<h3>'+pair('Selected publications','주요 논문')+'</h3><ul class="member-works">'+citations+'</ul>':'')+
-   '</div></article>';
- });
- return '<div class="wrap page">'+profiles.join('')+'</div>';
+function memberInterests(interests) {
+  if (!interests.length) return '';
+  const topics = interests.map(topic => `<li>${pair(...topic)}</li>`).join('');
+  return `<div class="member-interests">
+    <h3>${pair('Research interests', '관심 연구 분야')}</h3>
+    <ul>${topics}</ul>
+  </div>`;
 }
 
-function alumni(){return formerMembers.length?members(formerMembers):emptyPanel('Alumni profiles will be added here.','졸업생 소개를 준비하고 있습니다.')}
+function memberCitation(paper) {
+  const award = paper.award
+    ? ` <span class="work-award">${pair('Outstanding Paper Award', '우수논문상')}</span>`
+    : '';
+  return `<li>
+    ${go('publications/' + paper.id, pair(...paper.name))}
+    <span class="work-source">${paper.venue} ${paper.year}${award}</span>
+  </li>`;
+}
+
+function memberProfile(member) {
+  const portrait = member.photo
+    ? `<img class="portrait" loading="lazy" alt="" src="${member.photo}">`
+    : '';
+  const otherName = pair(
+    `<span lang="ko">${member.name[1]}</span>`,
+    `<span lang="en">${member.name[0]}</span>`
+  );
+  const research = member.research[0]
+    ? `<h3>${pair('Research', '연구 소개')}</h3><p>${pair(...member.research)}</p>`
+    : '';
+  const works = member.papers.map(id => papers.find(paper => paper.id === id)).filter(Boolean);
+  const selected = works.length
+    ? `<h3>${pair('Selected publications', '주요 논문')}</h3>
+       <ul class="member-works">${works.map(memberCitation).join('')}</ul>`
+    : '';
+
+  return `<article class="split member-profile">
+    <header>
+      ${portrait}
+      <h2>${pair(...member.name)}</h2>
+      <p class="other-name">${otherName}</p>
+      <p class="member-role">${pair(...member.role)}</p>
+      ${memberInterests(member.interests)}
+    </header>
+    ${research || selected ? `<div class="profile-text">${research}${selected}</div>` : ''}
+  </article>`;
+}
+
+function members(list = labMembers) {
+  if (!list.length) return emptyPanel('No member profiles yet.', '아직 등록된 구성원이 없습니다.');
+  return `<div class="wrap page">${list.map(memberProfile).join('')}</div>`;
+}
+
+function alumni() {
+  return formerMembers.length
+    ? members(formerMembers)
+    : emptyPanel('Alumni profiles will be added here.', '졸업생 소개를 준비하고 있습니다.');
+}
+
 function contact(){
  const line=(l,v)=>'<dt>'+l+'</dt><dd>'+v+'</dd>';
  return '<div class="page wrap"><section class="split"><h2>'+pair('Get in touch','연구 문의')+'</h2><div class="copy"><p>'+pair('For student inquiries and research collaborations, email Professor Ryu with a short introduction and the topic you would like to discuss.','연구실 참여나 공동 연구에 관심이 있으시면 간단한 자기소개와 논의하고 싶은 연구 주제를 적어 류법모 교수님께 이메일로 보내 주세요.')+'</p><dl>'+
@@ -144,10 +188,24 @@ function filterPapers(){
  });
  selectOne('#noresults').hidden=n>0; selectOne('.pubcount').innerHTML=pair(n+(n===1?' paper':' papers'), '논문 '+n+'편');
 }
-function findMatches(){
+function profileKeywords(member) {
+  return [...member.name, ...member.role, ...member.interests.flat(), ...member.research];
+}
+
+function findMatches() {
  const q=selectOne('#query').value;
+ const keywords = {
+   home: [title, uni, intro, 'News 소식'],
+   professor: [...prof, 'faculty, KAIST, ETRI, 교수, 지도교수'],
+   members: ['current students, 연구원, 재학생', ...labMembers.flatMap(profileKeywords)],
+   alumni: ['graduates, 동문', ...formerMembers.flatMap(profileKeywords)],
+   contact: ['office email map 주소 연락처 전화 I524 pmryu [at] bufs.ac.kr'],
+   gallery: ['photos, 사진', ...photos.flatMap(photo => photo.caption)]
+ };
  const records=[
-  ...Object.entries(pages).map(([id,n])=>[id,'',tr(n),[n, id==='professor'?[...prof,'faculty, KAIST, ETRI, 교수, 지도교수']:id==='members'?['current students, 연구원, 재학생',...labMembers.flatMap(m=>[...m.name,...m.role,...m.research])]:id==='alumni'?['graduates, 동문',...formerMembers.flatMap(m=>[...m.name,...m.role,...m.research])]:id==='contact'?['office email map 주소 연락처 전화 I524 pmryu [at] bufs.ac.kr']:id==='home'?[title,uni,intro,'News 소식']:id==='gallery'?['photos, 사진',...photos.flatMap(p=>p.caption)]:[]].flat(3).join(' ')]),
+  ...Object.entries(pages).map(([id, name]) => [
+    id, '', tr(name), [name, keywords[id] || []].flat(2).join(' ')
+  ]),
   ...papers.map(p=>['publications/'+p.id,p.venue+' '+p.year,tr(p.name),paperText(p)]),
   ...projects.map(p=>['projects/'+p.id,tr(pages.projects),tr(p.name),[p.when,p.name,p.about,p.partner].flat().join(' ')]),
   ...news.map(n=>[n.target||'home',t('News','소식')+' · '+n.date.replace('-','.'),tr(n.title),[n.date,...n.title,...n.body].join(' ')])

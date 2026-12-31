@@ -4,6 +4,16 @@
     "name_ko": "맥슈웰 데이브",
     "position_en": "Undergraduate Researcher",
     "position_ko": "학부연구생",
+    "interests_en": [
+      "Vision-language models",
+      "Korean handwriting recognition",
+      "Multilingual dialogue systems"
+    ],
+    "interests_ko": [
+      "비전·언어 모델",
+      "한국어 필기체 인식",
+      "다국어 대화 시스템"
+    ],
     "research_en": "Dave studies how vision-language models can read handwritten Korean and identify grammatical errors while preserving what learners actually wrote. He also worked on a multilingual chatbot for international students.",
     "research_ko": "한국어 학습자의 손글씨를 원문 그대로 읽고 문법 오류를 찾아내는 비전·언어 모델을 연구합니다. 외국인 유학생을 위한 다국어 챗봇 연구에도 참여했습니다.",
     "photo": "",

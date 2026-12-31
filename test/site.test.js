@@ -67,3 +67,33 @@ test('An invalid row leaves valid rows available in the browser', () => {
   assert.equal(rows.length, 1);
   assert.equal(rows[0].name[0], '&lt;Test&gt;');
 });
+
+test('Profile interests support translated, shared and omitted topics', () => {
+  const person = { name: 'Sample', position: 'Student' };
+  for (const key of ['members', 'alumni']) {
+    const [bilingual, shared, empty, single] = parseCollection(key, [
+      { ...person, interests_en: ['Vision & language', 'Dialogue'], interests_ko: ['시각과 언어', '대화'] },
+      { ...person, interests: ['NLP', '<AI>'] },
+      person,
+      { ...person, interests_ko: ['대화'] }
+    ]);
+    assert.deepEqual(bilingual.interests, [['Vision &amp; language', '시각과 언어'], ['Dialogue', '대화']]);
+    assert.deepEqual(shared.interests, [['NLP', 'NLP'], ['&lt;AI&gt;', '&lt;AI&gt;']]);
+    assert.deepEqual(empty.interests, []);
+    assert.deepEqual(single.interests, [['대화', '대화']]);
+    assert.throws(() => parseCollection(key, [{ ...person, interests: [' '] }]), /non-empty/);
+    assert.throws(() => parseCollection(key, [
+      { ...person, interests_en: ['NLP'], interests_ko: ['대화', '번역'] }
+    ]), /Match each/);
+  }
+});
+
+test('Every content file has a valid copyable example in the editing guide', () => {
+  const guide = read('README.md');
+  for (const key of collections) {
+    const section = guide.split(`<a id="${key}"></a>`)[1]?.split('<a id=')[0];
+    const sample = section?.match(/\x60{3}json\n([\s\S]+?)\n\x60{3}/);
+    assert.ok(sample, 'Missing example for ' + key);
+    assert.equal(parseCollection(key, [JSON.parse(sample[1])]).length, 1);
+  }
+});
