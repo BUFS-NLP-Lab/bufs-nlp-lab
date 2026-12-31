@@ -1,21 +1,21 @@
 // JSON is plain text. Only the site templates may contain markup.
-function check(condition, message) {
+export function check(condition, message) {
   if (!condition) throw new Error(message);
 }
 
-function text(value) {
+export function text(value) {
   check(typeof value === 'string' || typeof value === 'number', 'Expected plain text');
   return String(value).trim().replaceAll('&', '&amp;').replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 }
 
-function bilingual(row, key, fallback) {
+export function bilingual(row, key, fallback) {
   const shared = row[key] || row[key + '_en'] || row[key + '_ko'] || fallback;
   check(shared !== undefined, 'Missing ' + key);
   return [row[key + '_en'] || shared, row[key + '_ko'] || shared].map(text);
 }
 
-function link(value) {
+export function link(value) {
   if (!value) return '';
   const url = new URL(value);
   check(['https:', 'http:'].includes(url.protocol) && !url.username && !url.password,
@@ -46,7 +46,7 @@ function researchInterests(row) {
   return en.map((topic, index) => [text(topic), text(ko[index])]);
 }
 
-function member(row) {
+export function member(row) {
   const papers = row.papers ?? [];
   check(Array.isArray(papers), 'papers must be an array of IDs');
   return {
@@ -79,6 +79,7 @@ function publication(row) {
     year: row.year,
     journal: row.type === 'journal',
     venue: text(row.venue),
+    venueLabel: bilingual(row, 'venue'),
     name: bilingual(row, 'title'),
     names,
     meeting: bilingual(row, 'event', row.venue),
@@ -154,7 +155,7 @@ export function parseCollection(key, rows, onError = error => { throw error; }) 
   return records;
 }
 
-async function readJSON(path) {
+export async function readJSON(path) {
   const response = await fetch(new URL('../../data/' + path, import.meta.url));
   if (!response.ok) throw new Error(path + ' returned HTTP ' + response.status);
   return response.json();

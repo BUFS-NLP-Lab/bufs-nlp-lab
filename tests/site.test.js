@@ -3,10 +3,15 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { collections, parseCollection, loadData } from '../assets/js/data.js';
 import { memberDirectory } from '../assets/js/pages/members.js';
+import { loadSite } from '../assets/js/site.js';
+import { contact } from '../assets/js/pages/general.js';
+import { professor } from '../assets/js/pages/professor.js';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
-const data = await loadData(path => JSON.parse(read('data/' + path)));
+const readData = path => JSON.parse(read('data/' + path));
+const data = await loadData(readData);
+const settings = await loadSite(readData);
 const scriptPaths = readdirSync(new URL('assets/js/', root), { recursive: true })
   .filter(path => path.endsWith('.js')).map(path => 'assets/js/' + path);
 const scripts = scriptPaths.map(read).join('\n');
@@ -25,9 +30,54 @@ test('Publication IDs, profile references and news destinations are valid', () =
   for (const story of news) {
     if (story.target) assert.ok(targets.has(story.target), 'Unknown news target ' + story.target);
   }
-  for (const [, target] of scripts.matchAll(/go\('((?:publications|projects)\/[a-z0-9-]+)'\s*,/g)) {
+  for (const { target } of settings.professor.selected) {
     assert.ok(targets.has(target), 'Unknown research link ' + target);
   }
+});
+
+test('Homepage, professor and contact files load with matching translations', () => {
+  assert.deepEqual(settings.errors, []);
+  for (const key of ['site', 'professor', 'contact']) {
+    const row = readData(key + '.json');
+    for (const entry of [row, ...(row.selected_work || [])]) {
+      for (const field of Object.keys(entry)) {
+        if (!/_(en|ko)$/.test(field)) continue;
+        const other = field.slice(0, -2) + (field.endsWith('en') ? 'ko' : 'en');
+        assert.ok(Object.hasOwn(entry, other), key + ' is missing ' + other);
+      }
+    }
+  }
+  assert.ok(settings.site.intro.every(s => s.trim()));
+});
+
+test('Updating shared details once updates both pages without interpreting HTML', async () => {
+  const updated = await loadSite(path => {
+    const row = readData(path);
+    if (path === 'contact.json') row.email = 'lab [at] example.org';
+    if (path === 'professor.json') row.name_en = 'Example <Name>';
+    return row;
+  });
+  const pages = [contact(updated.contact, updated.professor, updated.site),
+    professor(updated.professor, updated.contact)];
+  for (const html of pages) {
+    assert.match(html, /mailto:lab@example\.org/);
+    assert.match(html, /lab \[at\] example\.org/);
+    assert.match(html, /Example &lt;Name&gt;/);
+    assert.doesNotMatch(html, /<Name>/);
+  }
+});
+
+test('A broken contact link leaves the introduction and professor profile available', async () => {
+  const issues = [];
+  const partial = await loadSite(path => {
+    const row = readData(path);
+    if (path === 'contact.json') row.map_url = 'data:,invalid';
+    return row;
+  }, error => issues.push(error));
+  assert.deepEqual(partial.errors, ['contact']);
+  assert.equal(issues.length, 1);
+  assert.deepEqual(partial.site.intro, settings.site.intro);
+  assert.ok(professor(partial.professor, partial.contact).includes(settings.professor.name[0]));
 });
 
 test('All published content loads and the year list covers exactly the archive', () => {
@@ -59,7 +109,7 @@ test('One broken year leaves other papers available', async () => {
 test('All local styles, scripts, illustrations and fonts resolve from their actual paths', () => {
   const html = read('index.html');
   const files = ['.nojekyll', 'index.html', ...scriptPaths,
-    ...[...members, ...alumni].map(m => m.photo).filter(Boolean), ...gallery.map(p => p.src)];
+    ...[settings.professor, ...members, ...alumni].map(m => m.photo).filter(Boolean), ...gallery.map(p => p.src)];
   for (const [, path] of (html + scripts).matchAll(/(?:href|src)="(\.\/[^"]+)"/g)) files.push(path);
   for (const style of files.filter(path => path.endsWith('.css'))) {
     for (const [, path] of read(style).matchAll(/url\("([^"]+)"\)/g)) {

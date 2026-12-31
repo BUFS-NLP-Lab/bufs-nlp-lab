@@ -6,6 +6,10 @@
 
 | Content | 항목 | File · 파일 | Example · 예시 |
 | --- | --- | --- | --- |
+| Homepage and links | 연구실 소개 및 링크 | [site.json](../data/site.json) | [Fields](#site) |
+| Professor | 지도교수 | [professor.json](../data/professor.json) | [Fields](#professor) |
+| Contact | 연락처 | [contact.json](../data/contact.json) | [Fields](#contact) |
+| Campus photo and logos | 배경 및 로고 | [images](../images) | [Files](#images) |
 | Current members | 현 구성원 | [members.json](../data/members.json) | [JSON](#members) |
 | Alumni | 졸업생 | [alumni.json](../data/alumni.json) | [JSON](#alumni) |
 | Publications | 논문 | [Publications by year · 연도별 논문](../data/publications) | [JSON](#publications) |
@@ -14,15 +18,66 @@
 | Gallery | 갤러리 | [gallery.json](../data/gallery.json) | [JSON](#gallery) |
 | Site design | 디자인 | [Styles](../assets/css) | [CSS](#styles) |
 
-1. Open the file and click the pencil. Copy the example object **inside the outer `[ ]`** and replace the example text. If the file contains `[]`, paste between the brackets. Separate entries with a comma and leave the last one without a trailing comma.
-2. Select **Commit changes**. For a review, choose a new branch, open a pull request and ask a lab member to check the names, links and translations.
-3. Changes to `main` automatically publish to [the lab website](https://bufs-nlp-lab.github.io/bufs-nlp-lab/). Check both languages after deployment.
+1. Open the file and click the pencil. Edit the text inside the quotes. Match each `_en` field with its `_ko` translation. Keep the field names and punctuation intact.
+2. For a new list entry, copy an example inside the outer `[ ]`. Put a comma between entries and leave the last entry without a trailing comma. For the homepage, professor and contact files, edit the existing fields directly.
+3. Select **Commit changes**. Changes to `main` go live automatically. Check English and Korean after deployment. For review, use a new branch and open a pull request.
 
-1. 파일을 열고 연필 아이콘을 누르세요. **바깥쪽 `[ ]` 안에** 예시를 붙여 넣고 내용을 수정하세요. 파일에 `[]`만 있어도 두 괄호 사이에 붙여 넣습니다. 항목 사이에만 쉼표를 넣으세요.
-2. **Commit changes**를 선택하세요. 검토가 필요하면 새 브랜치에서 풀 리퀘스트를 열고 연구실 동료에게 이름, 링크, 번역 확인을 요청하세요.
-3. `main`에 반영되면 [연구실 홈페이지](https://bufs-nlp-lab.github.io/bufs-nlp-lab/)가 자동으로 업데이트됩니다. 배포 후 한국어와 영어 화면을 모두 확인하세요.
+1. 파일을 열고 연필 아이콘을 누르세요. 따옴표 안의 내용을 수정하세요. `_en`은 영어, `_ko`는 한국어입니다. 필드명과 문장 바깥의 기호는 그대로 유지하세요.
+2. 목록에 새 항목을 추가할 때는 바깥쪽 `[ ]` 안에 예시를 붙여 넣으세요. 항목 사이에만 쉼표를 넣으세요. 연구실 소개, 지도교수, 연락처 파일은 기존 값을 직접 바꾸면 됩니다.
+3. **Commit changes**를 선택하세요. `main`에 반영하면 홈페이지가 자동으로 업데이트됩니다. 배포 후 한국어와 영어 화면을 확인하세요. 사전 검토가 필요하면 새 브랜치에서 풀 리퀘스트를 여세요.
 
 Only publish approved information and photos. The full commit history is public. 공개에 동의한 정보와 사진만 올리세요. 이전 커밋도 공개됩니다.
+
+<a id="site"></a>
+
+## Homepage and links · 연구실 소개 및 링크
+
+[Edit site.json](https://github.com/BUFS-NLP-Lab/bufs-nlp-lab/edit/main/data/site.json) · [View the homepage](https://bufs-nlp-lab.github.io/bufs-nlp-lab/)
+
+| Change · 수정할 내용 | Fields · 필드 |
+| --- | --- |
+| Homepage description and search text · 첫 화면 소개와 검색 문구 | `intro_en`, `intro_ko` |
+| Main heading · 첫 화면 제목 | `heading_en`, `heading_ko` |
+| Lab name in the header, tab and footer · 상단, 탭, 하단 연구실명 | `title_en`, `title_ko` |
+| University name, website and footer location · 학교명, 홈페이지, 하단 위치 | `university_en`, `university_ko`, `university_url`, `location_en`, `location_ko` |
+| Projects introduction · 연구 과제 소개 | `projects_intro_en`, `projects_intro_ko` |
+| Publication archives · 논문 목록 링크 | `journal_archive_url`, `conference_archive_url` |
+
+The navigation bar uses the short English name in both languages. The full Korean name appears in the Korean tab title and footer. The initial title and description for clients without JavaScript are in [index.html](../index.html).
+
+상단 메뉴에는 영문 약칭이 표시되며 한국어 화면의 탭 제목과 하단에는 국문 이름이 표시됩니다. 자바스크립트가 실행되지 않을 때 쓰이는 기본 제목과 설명은 [index.html](../index.html)에 있습니다.
+
+<a id="professor"></a>
+
+## Professor · 지도교수
+
+[Edit professor.json](https://github.com/BUFS-NLP-Lab/bufs-nlp-lab/edit/main/data/professor.json) · [Portraits](../images/members)
+
+Use the name without a title in `name_en` and `name_ko`. The profile adds `degree` and `honorific`. The same name appears on Contact and highlights matching authors in Publications. Set `photo` to the filename only. Keep the two interest lists in the same order. For each `selected_work` link use a publication year, paper ID or project ID, such as `publications/2026` or `projects/mapping`. An empty list hides the section.
+
+`name_en`과 `name_ko`에는 성명만 입력하세요. 교수 소개에는 `degree`와 `honorific`이 추가됩니다. 연락처와 논문 저자 강조에도 같은 이름이 쓰입니다. `photo`에는 파일명만 입력하세요. 관심 연구 분야의 한영 순서를 맞추세요. `selected_work`의 링크에는 `publications/2026`, `projects/mapping`처럼 연도나 논문 및 과제 ID를 사용하세요. 빈 목록은 표시되지 않습니다.
+
+<a id="contact"></a>
+
+## Contact · 연락처
+
+[Edit contact.json](https://github.com/BUFS-NLP-Lab/bufs-nlp-lab/edit/main/data/contact.json)
+
+Change `email` once for both Professor and Contact. Use `name [at] example.org`. The site creates the email link. Use the international number in `phone_en` for the call link and the domestic format in `phone_ko`. Enter each address line as a separate string. The university name is added automatically from [site.json](../data/site.json). Use `office_en` and `office_ko` for the room, `map_url` for the campus map and `inquiries_en` and `inquiries_ko` for the inquiry text.
+
+`email`에 `name [at] example.org` 형식으로 입력하면 교수 소개와 연락처에 함께 반영됩니다. 전화 연결에는 국제번호인 `phone_en`을 사용하며 `phone_ko`에는 국내 표기를 입력하세요. 주소는 한 줄씩 나누어 입력하세요. 학교명은 [site.json](../data/site.json)에서 자동으로 가져옵니다. 연구실 호수는 `office_en`과 `office_ko`, 캠퍼스 지도는 `map_url`, 문의 안내는 `inquiries_en`과 `inquiries_ko`에서 바꾸세요.
+
+<a id="images"></a>
+
+## Campus photo and logos · 배경 및 로고
+
+Replace the image under the same filename to keep the existing links. 파일명과 형식을 유지하고 이미지만 교체하면 기존 링크가 유지됩니다.
+
+| Image · 이미지 | File · 파일 |
+| --- | --- |
+| Campus banner · 학교 배경 | [campus.webp](../images/campus.webp) |
+| Header and footer · 상단 및 하단 로고 | [bufs-mark.png](../images/bufs-mark.png) |
+| Browser tab · 브라우저 탭 아이콘 | [bufs-icon.png](../images/bufs-icon.png) (114 × 114) |
 
 <a id="members"></a>
 
@@ -129,6 +184,8 @@ Open the file for the publication year, for example [2026.json](../data/publicat
 }
 ```
 
+Use `venue_ko` for a Korean venue label if it differs from `venue`. 학술지나 학술대회 명칭의 한국어 표기가 다르면 `venue_ko`에 입력하세요.
+
 Use a unique, stable `id` beginning with a lowercase letter and containing only lowercase letters, numbers and hyphens. The site groups papers by year and keeps the file order within each year. Choose `conference` or `journal`. For a journal, add `volume` and `issue` when available.
 
 영문 소문자로 시작하고 소문자, 숫자, 하이픈만 포함하는 고유한 `id`를 사용하세요. 논문은 연도별로 분류되며 같은 연도 안에서는 파일에 적힌 순서대로 표시됩니다. 학술대회 논문은 `conference`, 학술지 논문은 `journal`로 지정하세요. 학술지의 권과 호는 `volume`과 `issue`에 적으세요.
@@ -205,9 +262,9 @@ Upload approved photos to [images/gallery](../images/gallery) and enter the exac
 
 ## Site design · 디자인
 
-Edit the relevant file in [assets/css](../assets/css). Keep the stylesheet order in [index.html](../index.html) so the same rules take precedence. Page templates are in [assets/js/pages](../assets/js/pages). Shared names, links and the homepage introduction are in [site.js](../assets/js/site.js).
+Edit the relevant file in [assets/css](../assets/css). Keep the stylesheet order in [index.html](../index.html) so the same rules take precedence. Page templates are in [assets/js/pages](../assets/js/pages). Shared names, links and the homepage introduction are in [site.json](../data/site.json).
 
-[assets/css](../assets/css)에서 수정할 항목에 맞는 파일을 선택하세요. 기존 스타일 적용 순서를 유지하려면 [index.html](../index.html)에서 스타일시트 순서를 바꾸지 마세요. 페이지별 화면 구성은 [assets/js/pages](../assets/js/pages), 공통 명칭과 링크, 연구실 소개는 [site.js](../assets/js/site.js)에 있습니다.
+[assets/css](../assets/css)에서 수정할 항목에 맞는 파일을 선택하세요. 기존 스타일 적용 순서를 유지하려면 [index.html](../index.html)에서 스타일시트 순서를 바꾸지 마세요. 페이지별 화면 구성은 [assets/js/pages](../assets/js/pages), 공통 명칭과 링크, 연구실 소개는 [site.json](../data/site.json)에 있습니다.
 
 | Files · 파일 | Scope · 항목 |
 | --- | --- |

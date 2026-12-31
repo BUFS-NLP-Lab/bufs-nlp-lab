@@ -1,0 +1,40 @@
+{
+  "name_en": "Pum-Mo Ryu",
+  "name_ko": "류법모",
+  "degree": "Ph.D.",
+  "honorific": "교수",
+  "photo": "pum-mo-ryu.webp",
+  "position_en": "Professor at BUFS and Dean of the Graduate School of AI Language Convergence",
+  "position_ko": "부산외국어대학교 AI언어융합대학원장",
+  "interests_en": ["Information retrieval", "Natural language processing"],
+  "interests_ko": ["정보검색", "자연어처리"],
+  "research_en": "Professor Ryu also studies ontologies, question answering, large language models, and knowledge graphs. At BUFS, he works on tools for Korean language learners and multilingual information services.",
+  "research_ko": "류법모 교수는 온톨로지, 질의응답 기술, 대규모 언어 모델, 지식그래프도 연구합니다. 부산외국어대학교에서 한국어 학습을 돕는 도구와 다국어 정보 서비스에 관한 연구를 진행하고 있습니다.",
+  "background_en": "He earned a Ph.D. in Computer Science from KAIST and a master’s degree from POSTECH. Before joining BUFS, he was a principal researcher at the Electronics and Telecommunications Research Institute (ETRI).",
+  "background_ko": "한국과학기술원(KAIST)에서 전산학 박사 학위를, 포항공과대학교(POSTECH)에서 석사 학위를 받았습니다. 부산외국어대학교 부임 전에는 한국전자통신연구원(ETRI)에서 책임연구원으로 근무했습니다.",
+  "profile_url": "https://sites.google.com/site/pummoryu",
+  "scholar_url": "https://scholar.google.com/citations?hl=en&user=PIvbDLAAAAAJ",
+  "faculty_url": "https://www.bufs.ac.kr/bbs/my/ajax.view.skin.php?bo_table=bufs_professor&wr_id=138",
+  "selected_work": [
+    {
+      "title_en": "Korean handwriting recognition",
+      "title_ko": "한국어 필기체 인식",
+      "target": "publications/2026"
+    },
+    {
+      "title_en": "Multilingual dialogue",
+      "title_ko": "다국어 대화",
+      "target": "publications/chatbot"
+    },
+    {
+      "title_en": "Knowledge representation",
+      "title_ko": "지식표현",
+      "target": "projects/mapping"
+    },
+    {
+      "title_en": "Information extraction",
+      "title_ko": "정보 추출",
+      "target": "publications/invoice"
+    }
+  ]
+}

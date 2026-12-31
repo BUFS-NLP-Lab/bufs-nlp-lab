@@ -1,40 +1,51 @@
 import { loadData } from './data.js';
-import { intro, lead, links, pages, people, prof, profInterests, title, uni } from './site.js';
+import { loadSite, pages, people } from './site.js';
 import { ext, go, pair } from './shared.js';
 import { home, projectList, gallery, contact } from './pages/general.js';
 import { professor } from './pages/professor.js';
 import { members, alumni } from './pages/members.js';
 import { publications } from './pages/publications.js';
 
+const [records, settings] = await Promise.all([loadData(), loadSite()]);
 const {
   publications: papers, members: labMembers, alumni: formerMembers,
-  gallery: photos, projects, news, errors
-} = await loadData();
+  gallery: photos, projects, news
+} = records;
+const { site, professor: profile, contact: office } = settings;
+const errors = [...settings.errors, ...records.errors];
+const blank = ['', ''];
+const { title = pages.home, university = blank, heading = pages.home, intro = blank } = site || {};
+const universityCredit = i => {
+  const name = site?.school ? ext(site.school, university[i]) : university[i];
+  return [name, site?.location[i]].filter(Boolean).join(' · ');
+};
 
 const selectOne=s=>document.querySelector(s);
 const selectMany=s=>Array.from(document.querySelectorAll(s));
 const logo='<img class="lab-icon" width="42" height="42" alt="" src="./images/bufs-mark.png">';
 const closeMark='<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>';
 let lang=0, page='home', selection='';
+// Text inserted via DOM properties should not display HTML entities.
+const plainText = value => value.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&quot;', '"').replaceAll('&amp;', '&');
 const tr=pair=>pair[lang];
 const t=(en,ko)=>lang?ko:en;
 const label=(node,name)=>node.setAttribute('aria-label',name);
 
 const view = {
   home: () => home(news),
-  professor,
+  professor: () => professor(profile, office),
   members: () => members(labMembers),
   alumni: () => alumni(formerMembers, papers),
-  publications: () => publications(papers, t),
-  projects: () => projectList(projects),
+  publications: () => publications(papers, t, site, profile),
+  projects: () => projectList(projects, site?.projectsIntro || blank),
   gallery: () => gallery(photos),
-  contact
+  contact: () => contact(office, profile, site)
 };
 
 // Publication filters and site search
 const normalize=s=>String(s).replaceAll('&amp;', '&').toLowerCase().normalize('NFC').replace(/[\s.,·'’\-–]/gu,'');
 function includes(all,query){return query.toLowerCase().trim().split(/\s+/).every(w=>normalize(all).includes(normalize(w)))}
-const paperText=p=>[p.name,p.year,p.venue,p.journal?'journal article 학술지 논문':'conference 학술대회 논문',...p.names.flat(),p.meeting,p.location,p.dates,p.pp,p.about,p.award?'우수논문상 Outstanding Paper Award':''].flat().join(' ');
+const paperText=p=>[p.name,p.year,p.venueLabel,p.journal?'journal article 학술지 논문':'conference 학술대회 논문',...p.names.flat(),p.meeting,p.location,p.dates,p.pp,p.about,p.award?'우수논문상 Outstanding Paper Award':''].flat().join(' ');
 function filterPapers(){
  const y=selectOne('#year').value, kind=selectOne('#pub-type').value,query=selectOne('#filter').value;
  let n=0;
@@ -53,18 +64,24 @@ function profileKeywords(member) {
 function findMatches() {
  const q=selectOne('#query').value;
  const keywords = {
-   home: [title, uni, intro, 'News 소식'],
-   professor: [...prof, ...profInterests, 'ontologies, question answering, 온톨로지, 질의응답 기술, faculty, KAIST, ETRI, 교수, 지도교수'],
+   home: [title, heading, university, intro, 'News 소식'],
+   professor: ['faculty 교수 지도교수', ...(profile ? [
+     ...profileKeywords(profile), ...profile.background, ...profile.research,
+     ...profile.selected.flatMap(item => item.title)
+   ] : [])],
    members: ['current students, 연구원, 재학생', ...labMembers.flatMap(profileKeywords)],
    alumni: ['graduates, 동문', ...formerMembers.flatMap(member => [...profileKeywords(member), ...member.research])],
-   contact: ['office email map 주소 연락처 전화 I524 pmryu [at] bufs.ac.kr'],
+   contact: ['office email map 주소 연락처 전화', ...(office ? [
+     ...office.office, ...office.address.flat(), ...office.phone, office.email, office.email.replace('@', ' [at] '),
+     ...office.inquiries
+   ] : [])],
    gallery: ['photos, 사진', ...photos.flatMap(photo => photo.caption)]
  };
  const records=[
   ...Object.entries(pages).map(([id, name]) => [
     id, '', tr(name), [name, keywords[id] || []].flat(2).join(' ')
   ]),
-  ...papers.map(p=>['publications/'+p.id,p.venue+' '+p.year,tr(p.name),paperText(p)]),
+  ...papers.map(p=>['publications/'+p.id,tr(p.venueLabel)+' '+p.year,tr(p.name),paperText(p)]),
   ...projects.map(p=>['projects/'+p.id,tr(pages.projects),tr(p.name),[p.when,p.name,p.about,p.partner].flat().join(' ')]),
   ...news.map(n=>[n.target||'home',t('News','소식')+' · '+n.date.replace('-','.'),tr(n.title),[n.date,...n.title,...n.body].join(' ')])
  ];
@@ -112,9 +129,10 @@ let route=location.hash;
 function localize(){
  const active=lang?'ko':'en';
  document.documentElement.lang=active;
- document.title=(page==='home'?'':tr(pages[page])+' | ')+tr(title);
+ document.title=(page==='home'?'':tr(pages[page])+' | ')+plainText(tr(title));
+ if (site) selectOne('meta[name="description"]').content = plainText(tr(intro));
  selectOne('.skip').textContent=t('Skip to content','본문 바로가기');
- label(selectOne('.bar .brand'),tr(title)+' '+tr(pages.home));
+ label(selectOne('.bar .brand'),plainText(tr(title))+' '+tr(pages.home));
  label(selectOne('nav'),t('Primary navigation','주 메뉴'));
  label(selectOne('#menu'),t('Menu','메뉴'));
  selectOne('#en').setAttribute('aria-pressed',String(!lang));
@@ -138,14 +156,14 @@ function render(){
  const isHome=page==='home';
  selectOne('.mast').classList.toggle('inner',!isHome);
  selectOne('.mast').classList.toggle('no-photo',page==='gallery');
- selectOne('.bar .brand').innerHTML=logo+'BUFS NLP Lab';
+ selectOne('.bar .brand').innerHTML=logo+title[0];
  navigation();
  menu(false);
- selectOne('.intro').innerHTML='<div class="kicker">'+pair(...uni)+'</div><h1>'+(isHome?pair('Natural Language Processing Lab','자연어처리 연구실'):pair(...pages[page]))+'</h1>'+(isHome?'<p>'+pair(...lead)+'</p>':'');
+ selectOne('.intro').innerHTML='<div class="kicker">'+pair(...university)+'</div><h1>'+(isHome?pair(...heading):pair(...pages[page]))+'</h1>'+(isHome?'<p>'+pair(...intro)+'</p>':'');
  const warning=errors.length?'<p role="alert" class="wrap data-warning">'+
   pair('Some entries could not be loaded.','일부 항목을 불러오지 못했습니다.')+' ('+errors.join(', ')+')</p>':'';
  selectOne('main').innerHTML=warning+view[page]();
- selectOne('.foot .wrap').innerHTML='<div><a class="brand" href="#home">'+logo+pair(...title)+'</a><span class="credit">'+pair(ext(links.school,uni[0])+' · Busan, Republic of Korea',ext(links.school,uni[1])+' · 부산광역시 금정구')+'</span></div>';
+ selectOne('.foot .wrap').innerHTML='<div><a class="brand" href="#home">'+logo+pair(...title)+'</a><span class="credit">'+pair(universityCredit(0), universityCredit(1))+'</span></div>';
  selectOne('.close').innerHTML=closeMark;
  if(page==='publications'){
    selectOne('#year').value=papers.some(p=>String(p.year)===selection)?selection:'';

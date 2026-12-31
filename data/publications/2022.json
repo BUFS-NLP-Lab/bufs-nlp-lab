@@ -4,6 +4,7 @@
     "year": 2022,
     "type": "conference",
     "venue": "Bilingualism",
+    "venue_ko": "이중언어학회",
     "title_en": "Teaching Korean Vocabulary through Automatic Lexical Semantic Analysis: An Interdisciplinary Study",
     "title_ko": "자동 어휘의미 분석 기반 한국어 어휘 교육 서비스: 학제간 융합 연구",
     "authors_en": [
@@ -29,6 +30,7 @@
     "year": 2022,
     "type": "conference",
     "venue": "Multicultural Education",
+    "venue_ko": "다문화사회와 교육연구학회",
     "title_en": "Using Metaverse Platforms in Education: A Case Study at Busan University of Foreign Studies",
     "title_ko": "메타버스 플랫폼의 교육적 활용: 부산외대 사례를 중심으로",
     "authors_en": [
