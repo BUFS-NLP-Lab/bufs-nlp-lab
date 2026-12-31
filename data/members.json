@@ -14,7 +14,7 @@
     ],
     "research_en": "Dave studies how vision-language models can read handwritten Korean and identify grammatical errors while preserving what learners actually wrote. He also worked on a multilingual chatbot for international students.",
     "research_ko": "한국어 학습자의 손글씨를 원문 그대로 읽고 문법 오류를 찾아내는 비전·언어 모델을 연구합니다. 외국인 유학생을 위한 다국어 챗봇 연구에도 참여했습니다.",
-    "photo": "",
+    "photo": "dave-maxuell.webp",
     "papers": [
       "verification",
       "preservation",
@@ -26,13 +26,29 @@
     "name_ko": "임성원",
     "position_en": "Lab Member",
     "position_ko": "연구실 구성원",
-    "photo": ""
+    "interests_en": [
+      "Multimodal RAG",
+      "Information extraction"
+    ],
+    "interests_ko": [
+      "멀티모달 검색 증강 생성",
+      "정보 추출"
+    ],
+    "photo": "sungwon-lim.webp"
   },
   {
     "name_en": "Mun-Gi Jeon",
     "name_ko": "전문기",
     "position_en": "Lab Member",
     "position_ko": "연구실 구성원",
-    "photo": ""
+    "interests_en": [
+      "Document recognition and understanding",
+      "Vision-language models"
+    ],
+    "interests_ko": [
+      "문서 인식 및 이해",
+      "비전·언어 모델"
+    ],
+    "photo": "mun-gi-jeon.webp"
   }
 ]
