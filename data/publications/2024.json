@@ -1,0 +1,68 @@
+[
+  {
+    "id": "reading-evaluation",
+    "year": 2024,
+    "type": "conference",
+    "venue": "KIIT",
+    "title_en": "Evaluating an LLM-Based System for Generating Inferential Reading Questions in Korean",
+    "title_ko": "LLM 기반 한국어 추론적 읽기 문제 자동 생성 시스템 성능 평가",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Korean Institute of Information Technology Fall Conference",
+    "event_ko": "한국정보기술학회 추계 종합학술대회",
+    "date_en": "Nov 21–23, 2024",
+    "date_ko": "2024. 11. 21–23.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025082",
+    "show_original": true
+  },
+  {
+    "id": "reading-system",
+    "year": 2024,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Generating Inferential Reading Questions for Learners of Korean with Large Language Models",
+    "title_ko": "LLM을 활용한 한국어 학습자 대상 추론적 읽기 문제 자동생성 시스템",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 11–12, 2024",
+    "date_ko": "2024. 10. 11–12.",
+    "pages": "280–285",
+    "url": "https://sung1lim.github.io/publication/2024-10-01-llm-korean-reading-hclt",
+    "show_original": true
+  },
+  {
+    "id": "import-volume",
+    "year": 2024,
+    "type": "conference",
+    "venue": "KSAI",
+    "title": "The Integration of Imported Fishery Data and Analysis of Import Volume Fluctuations using Machine Learning",
+    "authors": [
+      "Sung Won Lim",
+      "Pum Mo Ryu"
+    ],
+    "event_en": "Korean Society of Artificial Intelligence Summer Conference",
+    "event_ko": "한국인공지능학회 하계학술대회",
+    "date_en": "Aug 15–17, 2024",
+    "date_ko": "2024. 8. 15–17.",
+    "pages": "",
+    "url": "https://aiassociation.kr/data/%5B%ED%95%A9%EB%B3%B8%5D%20%ED%95%9C%EA%B5%AD%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%ED%95%99%ED%9A%8C-2024%20%ED%95%98%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C%20%EB%85%BC%EB%AC%B8%EC%A7%91.pdf#page=75",
+    "url_type": "proceedings"
+  }
+]

@@ -1,0 +1,381 @@
+/* Lab typography and campus image */
+
+:root {
+  font-family: "Lab Text", "Lab Gothic", "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
+  --title: "Lab Head", "Lab Myeongjo", Georgia, "Batang", serif;
+}
+
+h1,
+h2,
+.brand {
+  font-family: var(--title);
+  font-weight: 700;
+  letter-spacing: -.024em;
+}
+
+.bar .brand {
+  letter-spacing: -.018em;
+}
+
+.brand .lab-icon {
+  object-fit: cover;
+  object-position: 52.5% 50%;
+  aspect-ratio: 1;
+  flex: none;
+  width: 44px;
+  height: 44px;
+}
+
+.foot .brand .lab-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.mast:before {
+  background-position: 50% 45%;
+}
+
+.mast:after {
+  background:
+    linear-gradient(90deg, rgba(7, 26, 42, .9), rgba(8, 30, 47, .70) 37%, rgba(9, 28, 39, .08) 76%),
+    linear-gradient(180deg, rgba(2, 19, 30, .76) 0%, rgba(4, 24, 41, .16) 44%, rgba(8, 25, 40, .11));
+}
+
+.intro {
+  padding: clamp(55px, 5.7vw, 94px) 0 clamp(60px, 6.35vw, 108px);
+}
+
+h1 {
+  font-size: clamp(2.6rem, 4.1vw, 4.4rem);
+  line-height: 1.13;
+  max-width: 15em;
+  letter-spacing: -.035em;
+}
+
+:lang(ko) h1 {
+  letter-spacing: -.038em;
+  line-height: 1.27;
+}
+
+.intro p {
+  max-width: 615px;
+  font-size: clamp(1.1rem, 1.37vw, 1.24rem);
+  text-wrap: pretty;
+}
+
+.kicker {
+  font-size: .85rem;
+  letter-spacing: .105em;
+}
+
+:lang(ko) .kicker {
+  font-size: .98rem;
+  letter-spacing: .055em;
+}
+
+.newslist li {
+  font-size: 1.055rem;
+}
+
+/* Publication metadata and source links */
+
+.paper > div {
+  min-width: 0;
+}
+
+.pubhead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.pubhead > a {
+  font-weight: 700;
+  font-size: .95rem;
+}
+
+.filters {
+  margin-bottom: 12px;
+}
+
+.pubcount {
+  font-size: .94rem;
+  margin: 0 0 10px;
+  color: var(--mute);
+  font-variant-numeric: tabular-nums;
+}
+
+.paper .meta {
+  line-height: 1.45;
+  padding-top: 2px;
+}
+
+.paper .meta .award {
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.paper h3 {
+  line-height: 1.4;
+  text-wrap: pretty;
+  font-size: 1.25rem;
+  letter-spacing: -.01em;
+  margin-bottom: 5px;
+}
+
+.paper h3 a {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+
+.paper h3 a:hover,
+.paper h3 a:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.paper .authors {
+  color: var(--ink);
+  margin: 4px 0;
+}
+
+.paper .authors strong {
+  font-weight: 700;
+}
+
+.paper .where,
+.paper .venue,
+.paper .original {
+  line-height: 1.55;
+  color: var(--mute);
+  font-size: .955rem;
+}
+
+.paper .venue a {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+.paper .original {
+  margin: 1px 0 9px;
+}
+
+.paper-links {
+  display: flex;
+  gap: 6px 25px;
+  margin-top: 9px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.paper-links a,
+.paper-links summary {
+  font-weight: 700;
+}
+
+.paper-links details {
+  margin: 0;
+  flex: 1;
+  min-width: 145px;
+}
+
+.paper-links details[open] {
+  flex-basis: 100%;
+}
+
+/* Responsive headings and publication details */
+
+@media (max-width: 1060px) {
+  .brand .lab-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .intro p {
+    max-width: 570px;
+  }
+}
+
+@media (max-width: 940px) {
+  .mast:after {
+    background: linear-gradient(90deg, #061a2edb, #03182d80), linear-gradient(#071d3066, #061c310d);
+  }
+
+  .intro p {
+    max-width: 535px;
+  }
+
+  .intro {
+    padding: 48px 0 58px;
+  }
+}
+
+@media (max-width: 660px) {
+  .brand .lab-icon {
+    width: 33px;
+    height: 33px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .mast:before {
+    background-position: 66% 48%;
+  }
+
+  .intro {
+    padding: 49px 0 54px;
+  }
+
+  .inner .intro {
+    padding: 32px 0;
+  }
+
+  .intro p {
+    font-size: 1.03rem;
+    line-height: 1.56;
+  }
+
+  h1 {
+    font-size: clamp(2.02rem, 8vw, 2.6rem);
+    text-wrap: balance;
+  }
+
+  :lang(ko) h1 {
+    font-size: clamp(1.9rem, 8vw, 2.45rem);
+  }
+
+  .kicker {
+    font-size: .785rem;
+    letter-spacing: .055em;
+  }
+
+  .paper h3 {
+    font-size: 1.115rem;
+  }
+
+  .paper .meta {
+    gap: 8px 12px;
+  }
+
+  .paper .authors {
+    font-size: .97rem;
+  }
+
+  .paper .where,
+  .paper .venue,
+  .paper .original {
+    font-size: .9rem;
+  }
+
+  .pubhead {
+    margin-bottom: 19px;
+  }
+
+  .filters {
+    gap: 7px;
+  }
+
+  .filters input {
+    font-size: .95rem;
+  }
+
+  .newslist li {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .brand .lab-icon {
+    width: 29px;
+    height: 29px;
+  }
+
+  .brand {
+    gap: 6px;
+  }
+
+  .controls {
+    gap: 5px;
+  }
+
+  .bar {
+    width: 94%;
+  }
+
+  .lang {
+    gap: 6px;
+  }
+
+  .headrow a {
+    max-width: none;
+    font-size: .86rem;
+  }
+
+  .headrow h2 {
+    font-size: 1.4rem;
+  }
+
+  .paper-links {
+    column-gap: 15px;
+  }
+}
+
+@media (max-width: 340px) {
+  .bar .brand {
+    font-size: .9rem;
+  }
+
+  .controls {
+    gap: 2px;
+  }
+
+  .lang {
+    gap: 4px;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  .filters input {
+    flex-basis: 100%;
+  }
+}
+
+:lang(en) .mast:not(.inner) h1 {
+  max-width: 11.7em;
+  text-wrap: balance;
+}
+
+.mast .intro p {
+  text-shadow: 0 1px 4px #06192b88;
+}
+
+@media (min-width: 941px) {
+  .mast:not(.inner) .intro {
+    padding-block: clamp(50px, 4.75vw, 90px) clamp(58px, 5.5vw, 95px);
+  }
+
+  .mast .intro p {
+    max-width: min(47vw, 610px);
+  }
+}
+
+@media (max-width: 510px) {
+  .filters input {
+    font-size: 1rem;
+  }
+
+  .filters select {
+    padding-right: 27px;
+    background-position: right 6px center;
+  }
+}

@@ -1,0 +1,147 @@
+/* Local fonts */
+
+@font-face {
+  font-family: "Lab Gothic";
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+AC00-D7A3;
+  src: url("../fonts/LabGothic-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lab Gothic";
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+AC00-D7A3;
+  src: url("../fonts/LabGothic-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lab Head";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/LabHead-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lab Myeongjo";
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+AC00-D7A3;
+  src: url("../fonts/LabMyeongjo-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lab Text";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/LabText-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lab Text";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/LabText-Regular.woff2") format("woff2");
+}
+
+/* Colors, page width and base styles */
+
+:root {
+  --navy: #102c45;
+  --ink: #172b3e;
+  --mute: #4d6274;
+  --link: #255477;
+  --line: #dce5e9;
+  --pale: #f1f6f8;
+  --accent: #ffcc00;
+  --page: min(84%, 1140px);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  color: var(--ink);
+  font-size: 100%;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+figure,
+ul,
+dl,
+dd {
+  margin: 0;
+}
+
+body {
+  background: white;
+}
+
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: middle;
+  flex: none;
+}
+
+a {
+  color: var(--link);
+  text-decoration-skip-ink: auto;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: #163c56;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid #d88700;
+  outline-offset: 4px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.wrap {
+  width: var(--page);
+  margin: auto;
+}

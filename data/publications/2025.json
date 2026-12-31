@@ -1,0 +1,160 @@
+[
+  {
+    "id": "bhutan",
+    "year": 2025,
+    "type": "journal",
+    "venue": "IDCR",
+    "title": "Exploring implementation strategies for ICT in education in developing countries: A case of Bhutan",
+    "authors": [
+      "Yoonjung Hwang",
+      "Moon Suk Hong",
+      "Pum-Mo Ryu",
+      "Gahyung Kim"
+    ],
+    "event": "International Development and Cooperation Review",
+    "date_en": "Dec 2025",
+    "date_ko": "2025. 12.",
+    "volume": "17",
+    "issue": "4",
+    "pages": "65–79",
+    "url": "https://doi.org/10.32580/idcr.2025.17.4.65"
+  },
+  {
+    "id": "invoice",
+    "year": 2025,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Information Extraction System for Unstructured Fishery Product Invoices using Semantic Schema and Domain Knowledge",
+    "title_ko": "의미 기반 스키마 및 도메인 지식을 활용한 비정형 수산물 인보이스 정보 추출 시스템",
+    "authors_en": [
+      "Mun-Gi Jeon",
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "전문기",
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 1–2, 2025",
+    "date_ko": "2025. 10. 1–2.",
+    "location_en": "Daejeon Convention Center (DCC)",
+    "location_ko": "대전 DCC",
+    "pages": "307–312",
+    "url": "https://koreascience.kr/article/CFKO202533043220794.page",
+    "summary_en": "The system uses knowledge of the seafood trade to identify corresponding fields across invoices with different layouts and organize them into a common format.",
+    "summary_ko": "수산물 거래 용어와 항목 간의 의미 관계를 활용해 양식이 다른 인보이스에서 같은 의미의 항목을 찾고 공통 형식으로 정리합니다."
+  },
+  {
+    "id": "labels",
+    "year": 2025,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Mitigating Data Scarcity by Language-Label in Multilingual Multi-Label Hate Speech Detection",
+    "title_ko": "다국어 다중레이블 혐오표현 탐지에서 언어-레이블 데이터 희소성 개선",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 1–2, 2025",
+    "date_ko": "2025. 10. 1–2.",
+    "location_en": "Daejeon Convention Center (DCC)",
+    "location_ko": "대전 DCC",
+    "pages": "454–459",
+    "url": "https://koreascience.kr/article/CFKO202533839627438.page",
+    "summary_en": "The study examines how to train a multilingual hate speech detector when some language and label combinations have very few examples.",
+    "summary_ko": "언어와 레이블의 특정 조합에 학습 사례가 부족한 상황에서 다국어 혐오표현 탐지 모델을 학습하는 방법을 연구했습니다."
+  },
+  {
+    "id": "chatbot",
+    "year": 2025,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Building Multilingual Multi-turn Dataset for International Students Assisting Chatbot",
+    "title_ko": "외국인 유학생 지원 챗봇을 위한 다국어 멀티턴 데이터셋 구축 및 활용",
+    "authors_en": [
+      "Dave Maxuell",
+      "Sungwon Lim",
+      "Robert Sweetha Malar",
+      "Doliev Jasurbek",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "맥슈웰 데이브",
+      "임성원",
+      "로버트 수위타 말라르",
+      "돌리예브 자수르벡",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 1–2, 2025",
+    "date_ko": "2025. 10. 1–2.",
+    "location_en": "Daejeon Convention Center (DCC)",
+    "location_ko": "대전 DCC",
+    "pages": "498–503",
+    "award": true,
+    "url": "https://sites.google.com/view/hclt-2025/프로그램",
+    "url_type": "program",
+    "summary_en": "The team turned university rules and guidance on banking, insurance, and student life into conversations in Korean, English, and Uzbek. The resulting dataset supports a chatbot that can handle follow-up questions from international students.",
+    "summary_ko": "학칙과 금융, 보험, 생활 지원 안내문을 바탕으로 한국어·영어·우즈베크어 대화 데이터를 구축했습니다. 유학생의 후속 질문에도 답할 수 있도록 이 데이터를 다국어 챗봇에 적용했습니다."
+  },
+  {
+    "id": "hate-multitask",
+    "year": 2025,
+    "type": "journal",
+    "venue": "JDCA",
+    "title_en": "Class imbalance mitigation and multi-task learning for multilingual hate speech detection",
+    "title_ko": "다국어 혐오표현 탐지를 위한 클래스 불균형 개선 및 멀티태스크 학습",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Journal of D-Culture Archives",
+    "event_ko": "디지털문화아카이브지",
+    "date_en": "Oct 2025",
+    "date_ko": "2025. 10.",
+    "volume": "8",
+    "issue": "2",
+    "pages": "215–237",
+    "url": "https://doi.org/10.23089/jdca.2025.8.2.010",
+    "show_original": true
+  },
+  {
+    "id": "ptuning",
+    "year": 2025,
+    "type": "conference",
+    "venue": "KIIT",
+    "title_en": "Generating Korean Language Learning Questions with P-Tuning v2 and Exploring Data Augmentation",
+    "title_ko": "P-Tuning v2 기반 한국어 교육 문항 자동 생성과 데이터 증강 가능성 탐색",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Korean Institute of Information Technology Summer Conference",
+    "event_ko": "한국정보기술학회 하계 종합학술대회",
+    "date_en": "Jun 12–14, 2025",
+    "date_ko": "2025. 6. 12–14.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288528",
+    "show_original": true
+  }
+]

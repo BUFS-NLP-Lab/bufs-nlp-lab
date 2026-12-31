@@ -1,14 +1,15 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
-import { collections, parseCollection } from '../js/data.js';
-import { memberDirectory } from '../js/members.js';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { collections, parseCollection, loadData } from '../assets/js/data.js';
+import { memberDirectory } from '../assets/js/pages/members.js';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
-const data = Object.fromEntries(collections.map(key =>
-  [key, parseCollection(key, JSON.parse(read('data/' + key + '.json')))]
-));
+const data = await loadData(path => JSON.parse(read('data/' + path)));
+const scriptPaths = readdirSync(new URL('assets/js/', root), { recursive: true })
+  .filter(path => path.endsWith('.js')).map(path => 'assets/js/' + path);
+const scripts = scriptPaths.map(read).join('\n');
 const { publications, projects, members, alumni, news, gallery } = data;
 
 test('Publication IDs, profile references and news destinations are valid', () => {
@@ -24,18 +25,60 @@ test('Publication IDs, profile references and news destinations are valid', () =
   for (const story of news) {
     if (story.target) assert.ok(targets.has(story.target), 'Unknown news target ' + story.target);
   }
-  for (const [, target] of read('js/main.js').matchAll(/go\('((?:publications|projects)\/[a-z0-9-]+)'\s*,/g)) {
+  for (const [, target] of scripts.matchAll(/go\('((?:publications|projects)\/[a-z0-9-]+)'\s*,/g)) {
     assert.ok(targets.has(target), 'Unknown research link ' + target);
   }
 });
 
-test('All local photographs, typefaces and site files exist', () => {
-  const files = ['.nojekyll', 'index.html', 'js/data.js', 'js/main.js', 'js/members.js', 'css/style.css',
-    'images/bufs-mark.png', 'images/campus.webp',
+test('All published content loads and the year list covers exactly the archive', () => {
+  assert.deepEqual(data.errors, []);
+  const years = JSON.parse(read('data/publications/years.json'));
+  assert.ok(years.every(Number.isInteger));
+  assert.equal(new Set(years).size, years.length);
+  const filenames = readdirSync(new URL('data/publications/', root))
+    .filter(name => name.endsWith('.json') && name !== 'years.json');
+  assert.deepEqual(filenames.sort(), years.map(y => y + '.json').sort());
+});
+
+test('One broken year leaves other papers available', async () => {
+  const record = { id: 'valid', year: 2025, type: 'journal', venue: 'Journal',
+    title: 'Sample paper', authors: ['Example'] };
+  const issues = [];
+  const sample = await loadData(path => {
+    if (path === 'publications/years.json') return [2026, 2025, 2024];
+    if (path === 'publications/2026.json') throw new Error('File is missing');
+    if (path === 'publications/2025.json') return [record];
+    if (path === 'publications/2024.json') return [record];
+    return [];
+  }, error => issues.push(error));
+  assert.deepEqual(sample.publications.map(p => p.id), ['valid']);
+  assert.deepEqual(sample.errors, ['publications']);
+  assert.equal(issues.length, 2);
+});
+
+test('All local styles, scripts, illustrations and fonts resolve from their actual paths', () => {
+  const html = read('index.html');
+  const files = ['.nojekyll', 'index.html', ...scriptPaths,
     ...[...members, ...alumni].map(m => m.photo).filter(Boolean), ...gallery.map(p => p.src)];
-  for (const [, path] of read('css/style.css').matchAll(/url\("\.\.\/([^"]+)"\)/g)) files.push(path);
-  for (const [, path] of read('js/main.js').matchAll(/<img\b[^>]*\bsrc="\.\/(images\/[^"]+)"/g)) files.push(path);
+  for (const [, path] of (html + scripts).matchAll(/(?:href|src)="(\.\/[^"]+)"/g)) files.push(path);
+  for (const style of files.filter(path => path.endsWith('.css'))) {
+    for (const [, path] of read(style).matchAll(/url\("([^"]+)"\)/g)) {
+      if (!path.startsWith('data:')) files.push(new URL(path, new URL(style, root)));
+    }
+  }
   for (const path of files) assert.ok(existsSync(new URL(path, root)), 'Missing ' + path);
+});
+
+test('Contributor links and example anchors stay valid after moving files', () => {
+  for (const doc of ['README.md', 'docs/editing.md']) {
+    for (const [, href] of read(doc).matchAll(/\]\(([^)]+)\)/g)) {
+      if (/^https?:/.test(href)) continue;
+      const [path, anchor] = href.split('#');
+      const target = new URL(path, new URL(doc, root));
+      assert.ok(existsSync(target), doc + ' links to missing ' + href);
+      if (anchor) assert.ok(read(target).includes('id="' + anchor + '"'), 'Missing ' + href);
+    }
+  }
 });
 
 test('New papers are sorted by year and work with a single title and author list', () => {
@@ -91,7 +134,7 @@ test('Profile interests support translated, shared and omitted topics', () => {
 });
 
 test('Every content file has a valid copyable example in the editing guide', () => {
-  const guide = read('README.md');
+  const guide = read('docs/editing.md');
   for (const key of collections) {
     const section = guide.split(`<a id="${key}"></a>`)[1]?.split('<a id=')[0];
     const sample = section?.match(/\x60{3}json\n([\s\S]+?)\n\x60{3}/);

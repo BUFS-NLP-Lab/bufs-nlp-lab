@@ -1,0 +1,63 @@
+[
+  {
+    "id": "question-attributes",
+    "year": 2017,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Building a Wikipedia-Based Resource of Category Attributes for Question Analysis",
+    "title_ko": "질문 분석을 위한 위키피디아 기반 카테고리 별 속성 자원 구축",
+    "authors": [
+      "공태용",
+      "김민지",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date": "2017",
+    "location_en": "Busan",
+    "location_ko": "부산",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322257",
+    "show_original": true
+  },
+  {
+    "id": "answer-types",
+    "year": 2017,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Building a Knowledge Base to Infer Semantic Relations between Candidate Answers and Lexical Answer Types in Question Answering",
+    "title_ko": "질의응답에서 정답후보와 어휘정답유형 사이의 의미적 연관성 추론을 위한 지식베이스 구축",
+    "authors": [
+      "양성훈",
+      "정예지",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date": "2017",
+    "location_en": "Busan",
+    "location_ko": "부산",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322245",
+    "show_original": true
+  },
+  {
+    "id": "myanmar-pos",
+    "year": 2017,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "A Part-of-Speech Tagging Standard for Burmese Morphological Analysis",
+    "title_ko": "미얀마어 형태소 분석을 위한 품사 태그 표준에 관한 연구",
+    "authors": [
+      "푸쁘윙꼬",
+      "우꼬레",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date": "2017",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07207763",
+    "show_original": true
+  }
+]

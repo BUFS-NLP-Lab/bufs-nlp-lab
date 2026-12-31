@@ -1,0 +1,68 @@
+[
+  {
+    "id": "activation",
+    "year": 2021,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Comparing Activation Functions for Intent Classification and Named Entity Recognition in Korean Chatbots",
+    "title_ko": "한국어 챗봇에서 의도 분류와 개체명 인식 모듈의 활성화 함수 성능 비교",
+    "authors": [
+      "임재순",
+      "박진우",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date_en": "Dec 2021",
+    "date_ko": "2021. 12.",
+    "pages": "1288–1290",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11036022",
+    "show_original": true
+  },
+  {
+    "id": "syntax-annotation",
+    "year": 2021,
+    "type": "journal",
+    "venue": "JKIIT",
+    "title_en": "Semi-Automatic Construction of Korean Morpho-syntactically Annotated Corpus using Automatic Analyzers & Linguistic Rules",
+    "title_ko": "자동분석기와 언어규칙 기반 한국어 형태-구문 부착 말뭉치 반자동 구축 방법",
+    "authors_en": [
+      "Pum-Mo Ryu",
+      "Hyo-Jung Oh"
+    ],
+    "authors_ko": [
+      "류법모",
+      "오효정"
+    ],
+    "event_en": "Journal of Korean Institute of Information Technology",
+    "event_ko": "한국정보기술학회논문지",
+    "date_en": "Aug 2021",
+    "date_ko": "2021. 8.",
+    "volume": "19",
+    "issue": "8",
+    "pages": "17–26",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10594603",
+    "show_original": true
+  },
+  {
+    "id": "graph-interface",
+    "year": 2021,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Implementing a Frame-Based Graph Database Interface",
+    "title_ko": "프레임 기반 그래프 데이터베이스 인터페이스 구현",
+    "authors": [
+      "임재순",
+      "이문경",
+      "류법모",
+      "임철수"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date_en": "Jun 2021",
+    "date_ko": "2021. 6.",
+    "pages": "1589–1591",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10583371",
+    "show_original": true
+  }
+]

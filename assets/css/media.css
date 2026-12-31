@@ -1,0 +1,36 @@
+/* Optional profile and gallery photographs. */
+
+.portrait {
+  display: block;
+  width: 132px;
+  max-width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  margin: 0 0 18px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+}
+
+.gallery-grid figure {
+  margin: 0;
+}
+
+.gallery-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+
+.gallery-grid figcaption {
+  margin-top: 10px;
+}
+
+.data-warning {
+  padding: 12px 0;
+  color: #8d3606;
+}

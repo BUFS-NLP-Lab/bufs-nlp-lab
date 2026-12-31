@@ -1,0 +1,448 @@
+/* Shared bilingual tracks. Both labels determine the size, including on zoom.
+   Keep the inactive translation out of keyboard navigation and the accessibility tree. */
+
+html {
+  scrollbar-gutter: stable;
+}
+
+html:lang(ko) {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.pair {
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr);
+  vertical-align: top;
+  min-width: 0;
+  max-width: 100%;
+  align-items: center;
+}
+
+.pair > [lang] {
+  grid-area: 1/1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.pair > [lang=ko],
+.citation .original {
+  word-break: keep-all;
+}
+
+html[lang=en] .pair > [lang=ko],
+html[lang=ko] .pair > [lang=en] {
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+p > .pair,
+h1 > .pair,
+h2 > .pair,
+h3 > .pair,
+.member-works a,
+.member-works a > .pair,
+.newslist li > span > .pair,
+.credit > .pair,
+.citation {
+  display: grid;
+}
+
+nav .pair,
+.members-toggle .pair,
+.lang button,
+.pub-sources .pair,
+.headrow a .pair {
+  white-space: nowrap;
+}
+
+.lang button {
+  font-weight: 700;
+  flex: none;
+}
+
+.lang button[aria-pressed=true] {
+  font-weight: 700;
+}
+
+nav > a,
+.members-toggle {
+  justify-content: center;
+  text-align: center;
+}
+
+nav a,
+.members-toggle {
+  font-weight: 600;
+}
+
+.member-group,
+.bar > * {
+  flex: none;
+}
+
+#people-panel {
+  width: 10.75rem;
+  max-width: 100vw;
+}
+
+#people-panel a {
+  text-align: left;
+}
+
+#people-panel a .pair {
+  width: auto;
+}
+
+.kicker,
+:lang(ko) .kicker {
+  letter-spacing: .085em;
+  font-size: .85rem;
+}
+
+.kicker .pair > [lang=ko] {
+  font-size: 1.14em;
+  letter-spacing: .05em;
+}
+
+.mast .intro h1,
+:lang(ko) .mast .intro h1 {
+  line-height: 1.16;
+  letter-spacing: -.035em;
+}
+
+.mast:not(.inner) .intro h1 {
+  max-width: 11.7em;
+}
+
+.mast:not(.inner) .intro h1 .pair > [lang=ko] {
+  font-size: 1.07em;
+  line-height: 1.27;
+}
+
+.mast .intro p,
+:lang(ko) .mast .intro p {
+  max-width: min(47vw, 610px);
+}
+
+.newslist li {
+  align-items: center;
+}
+
+.headrow a,
+.pub-sources a,
+.links a,
+.paper-links a,
+.headrow a,
+.paper-links a,
+.links a,
+.pub-sources a {
+  text-decoration: none;
+}
+
+.headrow a .pair > span,
+.paper-links a .pair > span,
+.links a .pair > span,
+.pub-sources a .pair > span,
+.links a:not(:has(.pair)) {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.split > *,
+.item > *,
+.newslist li > *,
+.foot .wrap > *,
+.foot .brand .pair {
+  min-width: 0;
+}
+
+.item:not(.paper) .meta {
+  white-space: nowrap;
+}
+
+.paper .meta .pair > span {
+  font-weight: inherit;
+}
+
+.paper .meta .pair {
+  max-width: 100%;
+}
+
+.paper-links summary .pair {
+  vertical-align: top;
+}
+
+.member-works a:hover .pair > span,
+.member-works a:focus-visible .pair > span {
+  text-decoration: underline;
+}
+
+.foot .brand {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.foot .brand .lab-icon {
+  flex: none;
+}
+
+.foot .wrap {
+  align-items: center;
+}
+
+.foot .credit {
+  max-width: 100%;
+}
+
+.foot .credit .pair > span {
+  overflow-wrap: break-word;
+}
+
+.foot .wrap > div:first-child {
+  max-width: 100%;
+}
+
+/* Responsive bilingual layouts */
+
+@media (min-width: 761px) {
+  .filters {
+    grid-template-columns: minmax(0, 1fr) 13rem 8.5rem;
+  }
+
+  .filters select,
+  .filters input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1060px) {
+  .mast .intro p,
+  :lang(ko) .mast .intro p {
+    max-width: 570px;
+  }
+}
+
+@media (max-width: 940px) {
+  .mast .intro p,
+  :lang(ko) .mast .intro p {
+    max-width: 535px;
+  }
+
+  nav > a,
+  .members-toggle {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .members-toggle {
+    justify-content: space-between;
+  }
+
+  #people-panel {
+    width: auto;
+  }
+}
+
+@media (min-width: 661px) and (max-width: 940px) {
+  .item:not(.paper) {
+    grid-template-columns: 145px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 660px) {
+  .mast:not(.inner) .intro h1,
+  :lang(ko) .mast:not(.inner) .intro h1 {
+    font-size: clamp(2rem, 8vw, 2.6rem);
+  }
+
+  .mast.inner .intro h1,
+  :lang(ko) .mast.inner .intro h1 {
+    font-size: 2rem;
+  }
+
+  .mast:not(.inner) .intro h1 .pair > [lang=ko] {
+    font-size: 1em;
+  }
+
+  .kicker,
+  :lang(ko) .kicker {
+    font-size: clamp(.68rem, 3.1vw, .785rem);
+    letter-spacing: .055em;
+  }
+
+  .newslist li {
+    align-items: start;
+  }
+
+  .headrow a .pair {
+    white-space: normal;
+    text-align: right;
+  }
+
+  .headrow h2 {
+    flex-shrink: 0;
+  }
+
+  .pubhead {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pub-sources {
+    gap: 8px 16px;
+  }
+
+  .filters select {
+    font-size: clamp(.82rem, 3.65vw, 1rem);
+  }
+
+  .foot .brand {
+    font-size: 1.07rem;
+  }
+
+  .foot .wrap {
+    overflow-wrap: anywhere;
+  }
+
+  .work-award {
+    display: inline-block;
+    margin-left: 9px;
+  }
+}
+
+@media (max-width: 375px) {
+  .filters select {
+    padding-left: 8px;
+    padding-right: 22px;
+    background-position: right 3px center;
+    background-size: 15px;
+  }
+
+  .pub-sources {
+    font-size: .885rem;
+    gap: 9px;
+  }
+
+  .foot .brand {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .bar .brand {
+    font-size: .86rem;
+  }
+
+  .bar .brand .lab-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .bar .controls {
+    gap: 2px;
+  }
+
+  .bar .lang {
+    font-size: .8rem;
+    gap: 4px;
+  }
+
+  .filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .filters select {
+    font-size: .95rem;
+  }
+
+  .headrow h2 {
+    font-size: 1.25rem;
+  }
+
+  .headrow a {
+    font-size: .81rem;
+  }
+}
+
+@media (max-width: 300px) {
+  .bar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 8px 0;
+  }
+
+  .bar .brand {
+    margin-inline: auto;
+  }
+
+  .controls {
+    margin-inline: auto;
+  }
+
+  .headrow {
+    flex-wrap: wrap;
+  }
+}
+
+/* Keep the text aligned with neighboring controls inside the shared tracks. */
+
+.intro p .pair > [lang] {
+  text-wrap: balance;
+}
+
+.intro .term {
+  white-space: nowrap;
+}
+
+.headrow a,
+.pub-sources {
+  text-align: right;
+}
+
+.newslist li > span > .pair,
+.member-works .pair {
+  align-items: start;
+}
+
+.citation {
+  align-items: stretch;
+}
+
+.citation > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.citation .authors {
+  margin: 0;
+  padding-block: 4px;
+}
+
+.citation .original {
+  margin-bottom: 5px;
+}
+
+.paper .meta > .pubtype,
+.paper .meta > .pubtype span {
+  font-weight: 400;
+}
+
+.pubhead .pair,
+.headrow .pair,
+.year-line .pair {
+  vertical-align: baseline;
+}
+
+@media (max-width: 660px) {
+  .pub-sources {
+    text-align: left;
+  }
+
+  .pubhead h2 .pair,
+  .headrow h2 .pair {
+    align-items: start;
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "verification",
+    "year": 2026,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Process-Reward-Guided Stepwise Verification for Grammatical Error Diagnosis and Correction in Korean Handwritten Text",
+    "title_ko": "과정 보상 기반 단계적 검증을 통한 한국어 손글씨 문법 오류 진단 및 교정",
+    "authors_en": [
+      "Dave Maxuell",
+      "Mun-Gi Jeon",
+      "Felicia Angel Wijaya",
+      "Ji-Yeong Oh",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "맥슈웰 데이브",
+      "전문기",
+      "위자야 펠리시아 엔젤",
+      "오지영",
+      "류법모"
+    ],
+    "event_en": "38th Annual Conference on Human and Language Technology",
+    "event_ko": "제38회 한글 및 한국어 정보처리 학술대회",
+    "date_en": "Oct 7–8, 2026",
+    "date_ko": "2026. 10. 7–8.",
+    "location_en": "Wyndham Grand Busan",
+    "location_ko": "윈덤 그랜드 부산",
+    "url": "https://sites.google.com/view/hclt2026/프로그램",
+    "url_type": "program",
+    "summary_en": "A vision-language model transcribes handwritten Korean, reconstructs the intended sentence, and diagnoses grammatical errors. The study compares three training strategies, including one that rewards individual verification steps.",
+    "summary_ko": "비전·언어 모델로 한국어 손글씨를 전사하고 기준 문장을 복원한 뒤 문법 오류를 진단합니다. 검증 단계마다 보상을 주는 방법을 포함해 세 가지 학습 전략을 비교했습니다."
+  },
+  {
+    "id": "preservation",
+    "year": 2026,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Synthetic Data Construction and VLM Over-Correction Mitigation for Preserving Learner Errors in Korean Handwriting Recognition",
+    "title_ko": "한국어 필기체 인식에서 학습자 오류 표현 보존을 위한 합성 데이터 구축 및 VLM 과교정 완화",
+    "authors_en": [
+      "Mun-Gi Jeon",
+      "Dave Maxuell",
+      "Felicia Angel Wijaya",
+      "Ji-Yeong Oh",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "전문기",
+      "맥슈웰 데이브",
+      "펠리시아 위자야",
+      "오지영",
+      "류법모"
+    ],
+    "event_en": "38th Annual Conference on Human and Language Technology",
+    "event_ko": "제38회 한글 및 한국어 정보처리 학술대회",
+    "date_en": "Oct 7–8, 2026",
+    "date_ko": "2026. 10. 7–8.",
+    "location_en": "Wyndham Grand Busan",
+    "location_ko": "윈덤 그랜드 부산",
+    "url": "https://koreascience.kr/article/CFKO202630057630354.page?lang=ko",
+    "summary_en": "When a model silently fixes a spelling error during transcription, a teacher loses evidence of what the learner wrote. This study uses synthetic handwriting to investigate how to preserve those errors during recognition.",
+    "summary_ko": "필기체 인식 과정에서 모델이 맞춤법을 미리 고치면 교사는 학습자가 실제로 쓴 표현을 확인하기 어렵습니다. 합성 손글씨 데이터를 활용해 인식 단계의 과교정을 줄이는 방법을 연구했습니다."
+  }
+]

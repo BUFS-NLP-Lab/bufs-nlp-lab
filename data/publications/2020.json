@@ -1,0 +1,70 @@
+[
+  {
+    "id": "hantonge-vocabulary",
+    "year": 2020,
+    "type": "journal",
+    "venue": "Cogito",
+    "title_en": "HanTongE: Word Translation Service Based on Natural Language Processing",
+    "title_ko": "한통이: 자연언어처리 기반 다국어 어휘대역 서비스",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "Cogito, Institute of Humanities, Pusan National University",
+    "event_ko": "코기토(부산대학교 인문학연구소)",
+    "date_en": "Jun 2020",
+    "date_ko": "2020. 6.",
+    "issue": "91",
+    "pages": "51–81",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09364514",
+    "show_original": true
+  },
+  {
+    "id": "pos-integration",
+    "year": 2020,
+    "type": "journal",
+    "venue": "KIISE",
+    "title_en": "Unified Methodology of Multiple POS Taggers for Large-scale Korean Linguistic GS Set Construction",
+    "title_ko": "대용량 표준 말뭉치 구축을 위한 다수 형태소 분석 결과 통합 방법론",
+    "authors": [
+      "김태영",
+      "류법모",
+      "김한샘",
+      "오효정"
+    ],
+    "event_en": "Journal of KIISE",
+    "event_ko": "정보과학회논문지",
+    "date_en": "Jun 2020",
+    "date_ko": "2020. 6.",
+    "volume": "47",
+    "issue": "6",
+    "pages": "596–602",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09353168",
+    "show_original": true
+  },
+  {
+    "id": "question-frames",
+    "year": 2020,
+    "type": "journal",
+    "venue": "JKIIT",
+    "title_en": "A Study on the Semantic Frame Representation of Natural Language Question for Knowledge Base Question and Answering",
+    "title_ko": "지식베이스 질의응답을 위한 자연언어 질문의 시맨틱 프레임 구조 표현 방법 연구",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "Journal of Korean Institute of Information Technology",
+    "event_ko": "한국정보기술학회논문지",
+    "date_en": "Mar 2020",
+    "date_ko": "2020. 3.",
+    "volume": "18",
+    "issue": "3",
+    "pages": "39–48",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09319951",
+    "show_original": true
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "lexical-semantics",
+    "year": 2022,
+    "type": "conference",
+    "venue": "Bilingualism",
+    "title_en": "Teaching Korean Vocabulary through Automatic Lexical Semantic Analysis: An Interdisciplinary Study",
+    "title_ko": "자동 어휘의미 분석 기반 한국어 어휘 교육 서비스: 학제간 융합 연구",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "45th National Conference of the Korean Society of Bilingualism",
+    "event_ko": "이중언어학회 제45차 전국학술대회 논문집",
+    "date_en": "Nov 12, 2022",
+    "date_ko": "2022. 11. 12.",
+    "location_en": "Online",
+    "location_ko": "온라인",
+    "pages": "181–196",
+    "url": "https://drive.google.com/drive/u/0/folders/1vfssNjOFkMv94HUTUEpPW3RnpQZ2yogu",
+    "url_type": "materials",
+    "venue_url": "http://www.korbiling.com/board01/view.asp?key=17451&Page=1",
+    "show_original": true
+  },
+  {
+    "id": "metaverse",
+    "year": 2022,
+    "type": "conference",
+    "venue": "Multicultural Education",
+    "title_en": "Using Metaverse Platforms in Education: A Case Study at Busan University of Foreign Studies",
+    "title_ko": "메타버스 플랫폼의 교육적 활용: 부산외대 사례를 중심으로",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "First Conference on Multicultural Society and Education",
+    "event_ko": "다문화사회와 교육연구학회 제1차 학술대회",
+    "date_en": "May 21, 2022",
+    "date_ko": "2022. 5. 21.",
+    "location_en": "Online",
+    "location_ko": "온라인",
+    "pages": "",
+    "url": "",
+    "venue_url": "https://ims.bufs.ac.kr/",
+    "show_original": true
+  },
+  {
+    "id": "hantonge-mobile",
+    "year": 2022,
+    "type": "journal",
+    "venue": "JDCA",
+    "title_en": "The Teaching and Learning Methods of Korean Language for Mobile Learning Focusing on the ‘HanTongE’ Mobile Application",
+    "title_ko": "모바일 러닝을 위한 한국어 교수·학습 방안 -‘한통이’ 모바일 애플리케이션을 중심으로-",
+    "authors_en": [
+      "Jihye Son",
+      "Kang Hyun Ju",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "손지혜",
+      "강현주",
+      "류법모"
+    ],
+    "event_en": "Journal of D-Culture Archives",
+    "event_ko": "디지털문화아카이브지",
+    "date_en": "May 2022",
+    "date_ko": "2022. 5.",
+    "volume": "5",
+    "issue": "1",
+    "pages": "133–155",
+    "url": "https://doi.org/10.23089/jdca.2022.5.1.008",
+    "venue_url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/323466/artclView.do",
+    "pdf_url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/283017/download.do",
+    "show_original": true
+  }
+]

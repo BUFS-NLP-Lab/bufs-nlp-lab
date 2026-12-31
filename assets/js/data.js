@@ -154,19 +154,48 @@ export function parseCollection(key, rows, onError = error => { throw error; }) 
   return records;
 }
 
-// A typo in a single record should leave the rest of the website usable.
-export async function loadData() {
+async function readJSON(path) {
+  const response = await fetch(new URL('../../data/' + path, import.meta.url));
+  if (!response.ok) throw new Error(path + ' returned HTTP ' + response.status);
+  return response.json();
+}
+
+// A missing or malformed year must not hide the rest of the archive.
+async function readPublications(read, report) {
+  const years = await read('publications/years.json');
+  check(Array.isArray(years), 'Expected an array of publication years');
+  const groups = await Promise.all([...new Set(years)].map(async year => {
+    try {
+      check(Number.isInteger(year) && year >= 1000 && year <= 9999, 'Invalid publication year');
+      const rows = await read('publications/' + year + '.json');
+      check(Array.isArray(rows), year + '.json must contain an array');
+      return rows.filter((paper, index) => {
+        if (paper?.year === year) return true;
+        report(new Error(year + '.json, entry ' + (index + 1) + ' has the wrong year'));
+        return false;
+      });
+    } catch (error) {
+      report(error);
+      return [];
+    }
+  }));
+  return groups.flat();
+}
+
+// The browser and the offline tests use the same loader and validation rules.
+export async function loadData(read = readJSON, onError = console.error) {
   const errors = new Set();
   const data = {};
   await Promise.all(collections.map(async key => {
     function report(error) {
       errors.add(key);
-      console.error(error);
+      onError(error);
     }
     try {
-      const response = await fetch(new URL('../data/' + key + '.json', import.meta.url));
-      if (!response.ok) throw new Error(key + '.json returned HTTP ' + response.status);
-      data[key] = parseCollection(key, await response.json(), report);
+      const rows = key === 'publications'
+        ? await readPublications(read, report)
+        : await read(key + '.json');
+      data[key] = parseCollection(key, rows, report);
     } catch (error) {
       report(error);
       data[key] = [];

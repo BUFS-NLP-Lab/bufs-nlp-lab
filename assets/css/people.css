@@ -1,0 +1,227 @@
+/* Professor and current members */
+
+.professor-profile .portrait {
+  width: clamp(140px, 18vw, 196px);
+  height: auto;
+  aspect-ratio: auto;
+  margin: 0;
+  justify-self: center;
+}
+
+.professor-interests {
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin-bottom: 16px;
+}
+
+.professor-interests dt {
+  color: var(--mute);
+  font-weight: 700;
+}
+
+@media (max-width: 660px) {
+  .professor-profile .portrait {
+    justify-self: start;
+  }
+}
+
+.directory-group + .directory-group {
+  margin-top: 42px;
+}
+
+.directory-group h2 {
+  font-size: clamp(1.35rem, 2.1vw, 1.7rem);
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--navy);
+  margin-bottom: 24px;
+}
+
+.directory-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  gap: 32px 48px;
+}
+
+.directory-person {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(14px, 2vw, 24px);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.directory-person > div {
+  min-width: 0;
+  max-width: 58ch;
+}
+
+.directory-person .portrait {
+  width: clamp(78px, 22%, 128px);
+  flex: none;
+  margin: 0;
+}
+
+.directory-person .directory-initials {
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(rgba(9, 36, 59, .75), rgba(9, 36, 59, .9)),
+    url("../../images/campus.webp") center / cover;
+  color: white;
+  font: 700 clamp(1.45rem, 2.4vw, 2rem) / 1 var(--title);
+  letter-spacing: .02em;
+}
+
+.directory-person h3 {
+  font-size: 1.27rem;
+  line-height: 1.35;
+}
+
+.directory-person .pair {
+  align-items: start;
+}
+
+.directory-label {
+  margin-top: 10px;
+  color: var(--mute);
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+.directory-topics {
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.directory-email {
+  margin-top: 6px;
+  font-size: .95rem;
+  color: var(--link);
+}
+
+@media (max-width: 360px) {
+  .directory-person {
+    flex-direction: column;
+  }
+}
+
+/* Alumni profiles and selected publications */
+
+.member-profile {
+  grid-template-columns: minmax(215px, 26%) minmax(0, 1fr);
+  align-items: start;
+}
+
+.member-profile + .member-profile {
+  border-color: #abbcc8;
+}
+
+.member-profile .other-name {
+  margin-top: 4px;
+  font-size: 1.08rem;
+  color: var(--mute);
+}
+
+.member-role {
+  color: var(--link);
+  font-weight: 700;
+  margin-top: 9px;
+}
+
+.member-interests {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+
+.member-interests h3 {
+  font-size: 1.08rem;
+  margin-bottom: 10px;
+}
+
+.member-interests ul {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.member-interests li {
+  position: relative;
+  padding-left: 15px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.member-interests li::before {
+  content: "";
+  position: absolute;
+  top: calc(0.725em - 3px);
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+}
+
+.member-interests .pair {
+  display: grid;
+  align-items: start;
+}
+
+.profile-text {
+  max-width: 780px;
+}
+
+.profile-text h3 {
+  font-size: 1.24rem;
+  margin-bottom: 8px;
+}
+
+.profile-text > p {
+  font-size: 1.06rem;
+  line-height: 1.72;
+  max-width: 710px;
+}
+
+.profile-text > p + h3 {
+  margin-top: 28px;
+}
+
+.member-works {
+  border-top: 2px solid var(--navy);
+  padding: 0;
+  list-style: none;
+}
+
+.member-works li {
+  border-bottom: 1px solid var(--line);
+  padding: 15px 0;
+}
+
+.member-works a {
+  color: var(--navy);
+  font-size: 1.035rem;
+  line-height: 1.48;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.member-works a:hover,
+.member-works a:focus-visible {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.work-source {
+  display: block;
+  color: var(--mute);
+  font-size: .93rem;
+  margin-top: 4px;
+}
+
+.work-award {
+  color: #855000;
+  margin-left: 12px;
+  font-weight: 700;
+}

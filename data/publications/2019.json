@@ -1,0 +1,129 @@
+[
+  {
+    "id": "morph-corpus",
+    "year": 2019,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Semi-Automatic Construction of a Morphologically Annotated Korean Corpus Using Multiple Analyzers and Linguistic Rules",
+    "title_ko": "복수 언어 분석기와 언어규칙 기반 한국어 형태소 부착 말뭉치 반자동 구축",
+    "authors": [
+      "이준우",
+      "한솔",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date_en": "Dec 2019",
+    "date_ko": "2019. 12.",
+    "pages": "431–433",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09301611",
+    "show_original": true
+  },
+  {
+    "id": "induction-motor",
+    "year": 2019,
+    "type": "journal",
+    "venue": "JAITC",
+    "title": "Study on the Analysis Error by Transverse Edge Effect of Flat Type Linear Induction Motor",
+    "authors": [
+      "Sung Gu Lee",
+      "Pum-Mo Ryu"
+    ],
+    "event": "Journal of Advanced Information Technology and Convergence",
+    "date_en": "Dec 2019",
+    "date_ko": "2019. 12.",
+    "volume": "9",
+    "issue": "2",
+    "pages": "107–113",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09286096"
+  },
+  {
+    "id": "parsed-corpus",
+    "year": 2019,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Semi-Automatic Treebank Construction Using Multiple Language Analyzers and Linguistic Rules",
+    "title_ko": "다중 언어분석기 및 언어규칙 기반 반자동 구문분석 말뭉치 구축",
+    "authors": [
+      "최진혁",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 학술발표논문집",
+    "date_en": "Jun 2019",
+    "date_ko": "2019. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "628–630",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763276",
+    "show_original": true
+  },
+  {
+    "id": "sejong",
+    "year": 2019,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Semi-Automatic Generation of a Universal Dependencies Corpus from the Sejong Constituency Treebank",
+    "title_ko": "세종구구조말뭉치 기반 Universal Dependency 말뭉치 반자동 생성 연구",
+    "authors": [
+      "원혜진",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 학술발표논문집",
+    "date_en": "Jun 2019",
+    "date_ko": "2019. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "545–547",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763248",
+    "show_original": true
+  },
+  {
+    "id": "hantonge-teaching",
+    "year": 2019,
+    "type": "journal",
+    "venue": "JTS",
+    "title": "Study on the Teaching Methods for Korean as a Foreign Language by using Mobile Apps focusing on ‘HanTongE’: A Multilingual Vocabulary Translation App",
+    "authors": [
+      "Jihye Son",
+      "Pum-Mo Ryu"
+    ],
+    "event": "The Journal of Transdisciplinary Studies",
+    "date_en": "Jun 2019",
+    "date_ko": "2019. 6.",
+    "volume": "3",
+    "issue": "1",
+    "pages": "19–33",
+    "kci_candidate": true,
+    "url": "https://journal.kci.go.kr/jts/archive/articleView?artiId=ART002657334",
+    "venue_url": "http://jts.jams.or.kr/"
+  },
+  {
+    "id": "hantonge-content",
+    "year": 2019,
+    "type": "journal",
+    "venue": "JDCA",
+    "title_en": "Developing Korean Language Learning Materials for Mobile Apps: The HanTongE Multilingual Vocabulary Translation App",
+    "title_ko": "모바일앱 활용을 위한 한국어 교육 콘텐츠 개발 연구 - 다국어 어휘대역 앱 ‘한통이’를 중심으로 -",
+    "authors_en": [
+      "Jihye Son",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "손지혜",
+      "류법모"
+    ],
+    "event_en": "Journal of D-Culture Archives",
+    "event_ko": "디지털문화아카이브지",
+    "date_en": "Apr 2019",
+    "date_ko": "2019. 4.",
+    "volume": "2",
+    "issue": "1",
+    "pages": "15–27",
+    "url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/282858/download.do",
+    "url_type": "pdf",
+    "venue_url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/323457/artclView.do",
+    "show_original": true
+  }
+]

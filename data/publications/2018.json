@@ -1,0 +1,132 @@
+[
+  {
+    "id": "word-spacing",
+    "year": 2018,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "A Hybrid Korean Word Spacing Module Using Eojeol and Morpheme Dictionaries and Heuristics",
+    "title_ko": "어절사전 및 형태소사전과 휴리스틱 방법을 이용한 Hybrid 한국어 띄어쓰기 모듈",
+    "authors": [
+      "박찬준",
+      "최진혁",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 학술발표논문집",
+    "date_en": "Dec 2018",
+    "date_ko": "2018. 12.",
+    "pages": "1774–1776",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07614089",
+    "show_original": true
+  },
+  {
+    "id": "two-stage",
+    "year": 2018,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "A Two-Stage Korean Compound Noun Decomposer",
+    "title_ko": "2단계 한국어 복합명사 분해기",
+    "authors": [
+      "박찬준",
+      "류법모"
+    ],
+    "event_en": "30th Annual Conference on Human and Language Technology",
+    "event_ko": "제30회 한글 및 한국어 정보처리 학술대회 논문집",
+    "date_en": "Oct 2018",
+    "date_ko": "2018. 10.",
+    "location_en": "Korea University, Seoul",
+    "location_ko": "서울, 고려대학교",
+    "pages": "495–497",
+    "url": "https://koreascience.kr/article/CFKO201832073078891.pdf",
+    "url_type": "pdf",
+    "show_original": true
+  },
+  {
+    "id": "spacing-challenge",
+    "year": 2018,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Word Spacing Error Correction and Compound Noun Decomposition: Overview of the 2018 Language Processing Challenge",
+    "title_ko": "자동띄어쓰기 오류 수정 및 복합명사 분해 개요: 2018 차세정 언어처리 경진대회",
+    "authors": [
+      "최진혁",
+      "류법모",
+      "오효정"
+    ],
+    "event_en": "30th Annual Conference on Human and Language Technology",
+    "event_ko": "제30회 한글 및 한국어 정보처리 학술대회 논문집",
+    "date_en": "Oct 2018",
+    "date_ko": "2018. 10.",
+    "location_en": "Korea University, Seoul",
+    "location_ko": "서울, 고려대학교",
+    "pages": "193–196",
+    "url": "https://s3.ap-northeast-2.amazonaws.com/journal-home/site/hclt/%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%86%B7.pdf#page=6",
+    "url_type": "program",
+    "show_original": true
+  },
+  {
+    "id": "dependency",
+    "year": 2018,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Building a Korean Universal Dependencies Corpus with a Focus on Syntactic Relations",
+    "title_ko": "한국어 Universal Dependency 말뭉치 구축 방안 연구: 구문 관계를 중심으로",
+    "authors": [
+      "원혜진",
+      "류법모"
+    ],
+    "event_en": "30th Annual Conference on Human and Language Technology",
+    "event_ko": "제30회 한글 및 한국어 정보처리 학술대회 논문집",
+    "date_en": "Oct 2018",
+    "date_ko": "2018. 10.",
+    "location_en": "Korea University, Seoul",
+    "location_ko": "서울, 고려대학교",
+    "pages": "329–333",
+    "url": "https://s3.ap-northeast-2.amazonaws.com/journal-home/site/hclt/%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%86%B7.pdf#page=9",
+    "url_type": "program",
+    "show_original": true
+  },
+  {
+    "id": "dictionary",
+    "year": 2018,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Dictionary-Based Compound Noun Decomposition through Resource Expansion",
+    "title_ko": "리소스 확장을 이용한 사전 기반 복합명사 분해기",
+    "authors": [
+      "박찬준",
+      "원혜진",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date_en": "Jun 2018",
+    "date_ko": "2018. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "684–686",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07503117",
+    "show_original": true
+  },
+  {
+    "id": "spam-ham",
+    "year": 2018,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Spam and Ham Classification Using an Ensemble of Machine Learning Algorithms",
+    "title_ko": "기계학습 알고리즘 앙상블 기법을 이용한 Spam/Ham 분류",
+    "authors": [
+      "박찬준",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date_en": "Jun 2018",
+    "date_ko": "2018. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "2043–2045",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07503585",
+    "show_original": true
+  }
+]
