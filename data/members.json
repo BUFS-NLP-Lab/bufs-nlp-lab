@@ -1,9 +1,24 @@
 [
   {
+    "name_en": "Sungwon Lim",
+    "name_ko": "임성원",
+    "position_en": "Master’s Student",
+    "position_ko": "석사과정",
+    "interests_en": [
+      "Multimodal RAG",
+      "Information extraction"
+    ],
+    "interests_ko": [
+      "멀티모달 검색 증강 생성",
+      "정보 추출"
+    ],
+    "photo": "sungwon-lim.webp"
+  },
+  {
     "name_en": "Dave Maxuell",
     "name_ko": "맥슈웰 데이브",
-    "position_en": "Undergraduate Researcher",
-    "position_ko": "학부연구생",
+    "position_en": "Undergraduate Intern",
+    "position_ko": "학부 인턴",
     "interests_en": [
       "Efficient foundation models",
       "Multimodal reasoning"
@@ -22,25 +37,10 @@
     ]
   },
   {
-    "name_en": "Sungwon Lim",
-    "name_ko": "임성원",
-    "position_en": "Lab Member",
-    "position_ko": "연구실 구성원",
-    "interests_en": [
-      "Multimodal RAG",
-      "Information extraction"
-    ],
-    "interests_ko": [
-      "멀티모달 검색 증강 생성",
-      "정보 추출"
-    ],
-    "photo": "sungwon-lim.webp"
-  },
-  {
     "name_en": "Mun-Gi Jeon",
     "name_ko": "전문기",
-    "position_en": "Lab Member",
-    "position_ko": "연구실 구성원",
+    "position_en": "Undergraduate Intern",
+    "position_ko": "학부 인턴",
     "interests_en": [
       "Document recognition and understanding",
       "Vision-language models"

@@ -1524,7 +1524,32 @@ h1 {
   }
 }
 
-/* Current member directory */
+/* Professor and current members */
+
+.professor-profile .portrait {
+  width: clamp(140px, 18vw, 196px);
+  height: auto;
+  aspect-ratio: auto;
+  margin: 0;
+  justify-self: center;
+}
+
+.professor-interests {
+  grid-template-columns: 1fr;
+  gap: 2px;
+  margin-bottom: 16px;
+}
+
+.professor-interests dt {
+  color: var(--mute);
+  font-weight: 700;
+}
+
+@media (max-width: 660px) {
+  .professor-profile .portrait {
+    justify-self: start;
+  }
+}
 
 .directory-group + .directory-group {
   margin-top: 42px;

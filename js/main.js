@@ -10,6 +10,7 @@ const {
 const title = ['BUFS NLP Lab','부산외대 자연어처리 연구실'];
 const uni = ['Busan University of Foreign Studies','부산외국어대학교'];
 const prof = ['Prof. Pum-Mo Ryu','류법모 교수'];
+const profInterests = ['Information retrieval, Natural language processing', '정보검색, 자연어처리'];
 const intro = ['Our AI research focuses on natural language processing (NLP) and large language models (LLMs).','우리 연구실은 자연어처리(NLP)와 대규모 언어 모델(LLM)을 중심으로 인공지능(AI)을 연구합니다.'];
 // Keep parenthesized terms with their Korean particles, even in a narrow column.
 const lead=[intro[0],intro[1].replace(/\S+\([A-Z]+\)[가-힣]+/g,'<span class="term">$&</span>')];
@@ -54,15 +55,35 @@ function home(){
      pair(headline(0),headline(1))+'</span></li>';
  }).join('')+'</ul></section>';
 }
-function professor(){
- return '<div class="wrap page"><section class="split"><h2>'+pair('Profile','교수 소개')+'</h2><div class="copy"><h3>'+pair('Pum-Mo Ryu, Ph.D.','류법모 교수')+'</h3><p class="muted">'+
- pair('Professor at BUFS and Dean of the Graduate School of AI Language Convergence','부산외국어대학교 AI언어융합대학원장')+'</p><p>'+
- pair('Professor Ryu studies natural language processing, large language models, question answering, and knowledge graphs. His work at BUFS includes Korean language learning tools and multilingual information services.','자연어처리, 대형 언어 모델, 질의응답, 지식그래프를 연구합니다. 부산외국어대학교에서 한국어 학습을 돕는 도구와 다국어 정보 서비스에 관한 연구를 진행하고 있습니다.')+
- '</p><p>'+pair('He earned a Ph.D. in Computer Science from KAIST and a master’s degree from POSTECH. Before joining BUFS, he was a principal researcher at the Electronics and Telecommunications Research Institute (ETRI).','한국과학기술원(KAIST)에서 전산학 박사 학위를, 포항공과대학교(POSTECH)에서 석사 학위를 받았습니다. 부산외국어대학교 부임 전에는 한국전자통신연구원(ETRI)에서 책임연구원으로 근무했습니다.')+
- '</p><div class="links">'+ext(links.profile,pair('Personal website','개인 홈페이지'))+ext(links.scholar,'Google Scholar')+ext(links.faculty,pair('BUFS profile','교수 소개'))+email+'</div></div></section>'+
- '<section class="split"><h2>'+pair('Research interests','연구 분야')+'</h2><div class="copy"><p>'+
- pair(go('publications/2026','Korean handwriting recognition')+' · '+go('publications/chatbot','Multilingual dialogue')+' · '+go('projects/mapping','Knowledge representation')+' · '+go('publications/invoice','Information extraction'),
-      go('publications/2026','한국어 필기체 인식')+' · '+go('publications/chatbot','다국어 대화')+' · '+go('projects/mapping','지식표현')+' · '+go('publications/invoice','정보 추출'))+'</p></div></section></div>';
+function professor() {
+  return `<div class="wrap page">
+    <section class="split professor-profile">
+      <img class="portrait" src="./images/members/pum-mo-ryu.webp" alt="" width="413" height="531">
+      <div class="copy">
+        <h2>${pair('Pum-Mo Ryu, Ph.D.', '류법모 교수')}</h2>
+        <p class="muted">${pair('Professor at BUFS and Dean of the Graduate School of AI Language Convergence', '부산외국어대학교 AI언어융합대학원장')}</p>
+        <dl class="professor-interests">
+          <dt>${pair('Research interests', '관심 연구 분야')}</dt>
+          <dd>${pair(...profInterests)}</dd>
+        </dl>
+        <p>${pair('Professor Ryu also studies ontologies, question answering, large language models, and knowledge graphs. At BUFS, he works on tools for Korean language learners and multilingual information services.', '류법모 교수는 온톨로지, 질의응답 기술, 대규모 언어 모델, 지식그래프도 연구합니다. 부산외국어대학교에서 한국어 학습을 돕는 도구와 다국어 정보 서비스에 관한 연구를 진행하고 있습니다.')}</p>
+        <p>${pair('He earned a Ph.D. in Computer Science from KAIST and a master’s degree from POSTECH. Before joining BUFS, he was a principal researcher at the Electronics and Telecommunications Research Institute (ETRI).', '한국과학기술원(KAIST)에서 전산학 박사 학위를, 포항공과대학교(POSTECH)에서 석사 학위를 받았습니다. 부산외국어대학교 부임 전에는 한국전자통신연구원(ETRI)에서 책임연구원으로 근무했습니다.')}</p>
+        <div class="links">
+          ${ext(links.profile, pair('Personal website', '개인 홈페이지'))}
+          ${ext(links.scholar, 'Google Scholar')}
+          ${ext(links.faculty, pair('BUFS profile', '교수 소개'))}
+          ${email}
+        </div>
+      </div>
+    </section>
+    <section class="split">
+      <h2>${pair('Selected work', '주요 연구')}</h2>
+      <div class="copy"><p>${pair(
+        go('publications/2026','Korean handwriting recognition')+' · '+go('publications/chatbot','Multilingual dialogue')+' · '+go('projects/mapping','Knowledge representation')+' · '+go('publications/invoice','Information extraction'),
+        go('publications/2026','한국어 필기체 인식')+' · '+go('publications/chatbot','다국어 대화')+' · '+go('projects/mapping','지식표현')+' · '+go('publications/invoice','정보 추출')
+      )}</p></div>
+    </section>
+  </div>`;
 }
 function publicationRow(p){
  const winner=p.award?'<span class="award">'+pair('Outstanding Paper Award','우수논문상')+'</span>':'';
@@ -174,7 +195,7 @@ function contact(){
  line(pair('Professor','지도교수'),ext(links.profile,pair(...authors.r)))+line(pair('Email','이메일'),email)+line(pair('Office phone','연구실 전화'),'<a href="tel:+82515096782">'+pair('+82 51 509 6782','051-509-6782')+'</a>')+'</dl></div></section>'+
  '<section class="split"><h2>'+pair('Visiting BUFS','찾아오시는 길')+'</h2><div class="copy"><dl>'+line(pair('Faculty office','교수 연구실'),pair('Room I524','I동 524호'))+line(pair('Address','주소'),pair('Busan University of Foreign Studies<br>65, Geumsaem-ro 485beon-gil, Geumjeong-gu,<br>Busan 46234, Republic of Korea','(46234) 부산광역시 금정구 금샘로485번길 65<br>부산외국어대학교'))+'</dl><div class="links">'+ext(links.map,pair('Campus map','캠퍼스 지도'))+ext(links.school,pair('University website','대학 홈페이지'))+'</div></div></section></div>';
 }
-const normalize=s=>String(s).replaceAll('&amp;', '&').toLowerCase().normalize('NFC').replace(/[\s.,·\-–]/gu,'');
+const normalize=s=>String(s).replaceAll('&amp;', '&').toLowerCase().normalize('NFC').replace(/[\s.,·'’\-–]/gu,'');
 function includes(all,query){return query.toLowerCase().trim().split(/\s+/).every(w=>normalize(all).includes(normalize(w)))}
 const paperText=p=>[p.name,p.year,p.venue,p.journal?'journal article 학술지 논문':'conference 학술대회 논문',...p.names.flat(),p.meeting,p.location,p.dates,p.pp,p.about,p.award?'우수논문상 Outstanding Paper Award':''].flat().join(' ');
 function filterPapers(){
@@ -196,7 +217,7 @@ function findMatches() {
  const q=selectOne('#query').value;
  const keywords = {
    home: [title, uni, intro, 'News 소식'],
-   professor: [...prof, 'faculty, KAIST, ETRI, 교수, 지도교수'],
+   professor: [...prof, ...profInterests, 'ontologies, question answering, 온톨로지, 질의응답 기술, faculty, KAIST, ETRI, 교수, 지도교수'],
    members: ['current students, 연구원, 재학생', ...labMembers.flatMap(profileKeywords)],
    alumni: ['graduates, 동문', ...formerMembers.flatMap(member => [...profileKeywords(member), ...member.research])],
    contact: ['office email map 주소 연락처 전화 I524 pmryu [at] bufs.ac.kr'],

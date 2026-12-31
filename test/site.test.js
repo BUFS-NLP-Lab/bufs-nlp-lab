@@ -34,6 +34,7 @@ test('All local photographs, typefaces and site files exist', () => {
     'images/bufs-mark.png', 'images/campus.webp',
     ...[...members, ...alumni].map(m => m.photo).filter(Boolean), ...gallery.map(p => p.src)];
   for (const [, path] of read('css/style.css').matchAll(/url\("\.\.\/([^"]+)"\)/g)) files.push(path);
+  for (const [, path] of read('js/main.js').matchAll(/<img\b[^>]*\bsrc="\.\/(images\/[^"]+)"/g)) files.push(path);
   for (const path of files) assert.ok(existsSync(new URL(path, root)), 'Missing ' + path);
 });
 
