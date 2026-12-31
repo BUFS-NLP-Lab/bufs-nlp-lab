@@ -132,3 +132,18 @@ test('Only supplied public contact and photo fields are displayed', () => {
   assert.match(html, /second \[at\] example.org/);
   assert.doesNotMatch(html, /@|directory-label/);
 });
+
+test('Profiles without photos show initials and retain the member’s role', () => {
+  const list = parseCollection('members', [
+    { name: 'Data Researcher', position: 'Lab Member' },
+    { name: 'Min-Ji Kim', position: 'Lab Member' },
+    { name: 'Test Photo', position: 'Lab Member', photo: 'portrait.png' }
+  ]);
+  const html = memberDirectory(list, english => english);
+  assert.match(html, /<h2>Lab Members<\/h2>/);
+  assert.equal(html.match(/directory-initials/g).length, 2);
+  assert.match(html, /aria-hidden="true">DR<\/span>/);
+  assert.match(html, /aria-hidden="true">MK<\/span>/);
+  assert.doesNotMatch(html, />TP<\/span>/);
+  assert.match(html, /src="\.\/images\/members\/portrait.png"/);
+});

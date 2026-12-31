@@ -20,5 +20,19 @@
       "preservation",
       "chatbot"
     ]
+  },
+  {
+    "name_en": "Sungwon Lim",
+    "name_ko": "임성원",
+    "position_en": "Lab Member",
+    "position_ko": "연구실 구성원",
+    "photo": ""
+  },
+  {
+    "name_en": "Mun-Gi Jeon",
+    "name_ko": "전문기",
+    "position_en": "Lab Member",
+    "position_ko": "연구실 구성원",
+    "photo": ""
   }
 ]

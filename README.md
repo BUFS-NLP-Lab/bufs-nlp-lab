@@ -57,9 +57,9 @@ Profiles with the same position appear together. Each entry shows the member’s
 
 직위가 같은 구성원은 한 그룹으로 표시됩니다. 선택한 언어로 이름과 관심 연구 분야가 표시됩니다. 구성원 목록에서는 연구 소개와 논문 목록을 생략하며 논문은 [논문 페이지](https://bufs-nlp-lab.github.io/bufs-nlp-lab/#publications)에서 확인할 수 있습니다.
 
-Photos and email addresses are optional. Upload an approved portrait to [images/members](images/members) and enter its filename in `photo`. Only add an address approved for public display, using the format `name [at] example.org`. The repository is public.
+Photos and email addresses are optional. A profile without a photo shows initials over the BUFS campus image. Upload an approved portrait to [images/members](images/members) and enter its filename in `photo`. Only add an address approved for public display, using the format `name [at] example.org`. The repository is public.
 
-사진과 이메일은 선택 사항입니다. 공개 동의를 받은 사진을 [images/members](images/members)에 올리고 `photo`에 파일명을 적으세요. 저장소는 공개되어 있으므로 공개에 동의한 이메일만 `name [at] example.org` 형식으로 입력하세요.
+사진과 이메일은 선택 사항입니다. 사진이 없으면 부산외대 캠퍼스 이미지를 배경으로 영문 이름의 이니셜을 표시합니다. 공개 동의를 받은 사진을 [images/members](images/members)에 올리고 `photo`에 파일명을 적으세요. 저장소는 공개되어 있으므로 공개에 동의한 이메일만 `name [at] example.org` 형식으로 입력하세요.
 
 <a id="alumni"></a>
 

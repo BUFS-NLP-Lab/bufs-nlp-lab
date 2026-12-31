@@ -1562,6 +1562,17 @@ h1 {
   margin: 0;
 }
 
+.directory-person .directory-initials {
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(rgba(9, 36, 59, .75), rgba(9, 36, 59, .9)),
+    url("../images/campus.webp") center / cover;
+  color: white;
+  font: 700 clamp(1.45rem, 2.4vw, 2rem) / 1 var(--title);
+  letter-spacing: .02em;
+}
+
 .directory-person h3 {
   font-size: 1.27rem;
   line-height: 1.35;
