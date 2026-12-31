@@ -1,4 +1,5 @@
 import { loadData } from './data.js';
+import { memberDirectory } from './members.js';
 
 const {
   publications: papers, members: labMembers, alumni: formerMembers,
@@ -128,7 +129,7 @@ function memberCitation(paper) {
   </li>`;
 }
 
-function memberProfile(member) {
+function alumniProfile(member) {
   const portrait = member.photo
     ? `<img class="portrait" loading="lazy" alt="" src="${member.photo}">`
     : '';
@@ -157,15 +158,14 @@ function memberProfile(member) {
   </article>`;
 }
 
-function members(list = labMembers) {
-  if (!list.length) return emptyPanel('No member profiles yet.', '아직 등록된 구성원이 없습니다.');
-  return `<div class="wrap page">${list.map(memberProfile).join('')}</div>`;
+function members() {
+  if (!labMembers.length) return emptyPanel('No member profiles yet.', '아직 등록된 구성원이 없습니다.');
+  return `<div class="wrap page">${memberDirectory(labMembers, pair)}</div>`;
 }
 
 function alumni() {
-  return formerMembers.length
-    ? members(formerMembers)
-    : emptyPanel('Alumni profiles will be added here.', '졸업생 소개를 준비하고 있습니다.');
+  if (!formerMembers.length) return emptyPanel('Alumni profiles will be added here.', '졸업생 소개를 준비하고 있습니다.');
+  return `<div class="wrap page">${formerMembers.map(alumniProfile).join('')}</div>`;
 }
 
 function contact(){
@@ -189,7 +189,7 @@ function filterPapers(){
  selectOne('#noresults').hidden=n>0; selectOne('.pubcount').innerHTML=pair(n+(n===1?' paper':' papers'), '논문 '+n+'편');
 }
 function profileKeywords(member) {
-  return [...member.name, ...member.role, ...member.interests.flat(), ...member.research];
+  return [...member.name, ...member.role, ...member.interests.flat()];
 }
 
 function findMatches() {
@@ -198,7 +198,7 @@ function findMatches() {
    home: [title, uni, intro, 'News 소식'],
    professor: [...prof, 'faculty, KAIST, ETRI, 교수, 지도교수'],
    members: ['current students, 연구원, 재학생', ...labMembers.flatMap(profileKeywords)],
-   alumni: ['graduates, 동문', ...formerMembers.flatMap(profileKeywords)],
+   alumni: ['graduates, 동문', ...formerMembers.flatMap(member => [...profileKeywords(member), ...member.research])],
    contact: ['office email map 주소 연락처 전화 I524 pmryu [at] bufs.ac.kr'],
    gallery: ['photos, 사진', ...photos.flatMap(photo => photo.caption)]
  };

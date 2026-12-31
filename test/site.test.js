@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { collections, parseCollection } from '../js/data.js';
+import { memberDirectory } from '../js/members.js';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
@@ -29,7 +30,7 @@ test('Publication IDs, profile references and news destinations are valid', () =
 });
 
 test('All local photographs, typefaces and site files exist', () => {
-  const files = ['.nojekyll', 'index.html', 'js/data.js', 'js/main.js', 'css/style.css',
+  const files = ['.nojekyll', 'index.html', 'js/data.js', 'js/main.js', 'js/members.js', 'css/style.css',
     'images/bufs-mark.png', 'images/campus.webp',
     ...[...members, ...alumni].map(m => m.photo).filter(Boolean), ...gallery.map(p => p.src)];
   for (const [, path] of read('css/style.css').matchAll(/url\("\.\.\/([^"]+)"\)/g)) files.push(path);
@@ -96,4 +97,38 @@ test('Every content file has a valid copyable example in the editing guide', () 
     assert.ok(sample, 'Missing example for ' + key);
     assert.equal(parseCollection(key, [JSON.parse(sample[1])]).length, 1);
   }
+});
+
+test('The directory groups positions, translates interests and omits long profiles', () => {
+  const student = { position_en: 'Undergraduate Researcher', position_ko: '학부연구생' };
+  const list = parseCollection('members', [
+    { ...student, name_en: 'Sam', name_ko: '샘', research: 'Extended research bio',
+      interests_en: ['Speech', 'Vision'], interests_ko: ['음성', '시각'], papers: ['sample'] },
+    { position: 'Intern', name: 'Alex' },
+    { ...student, name: 'Robin' }
+  ]);
+  const en = memberDirectory(list, (english, korean) => english);
+  const ko = memberDirectory(list, (english, korean) => korean);
+  assert.equal(en.match(/<h2>/g).length, 2);
+  assert.equal(en.match(/<article/g).length, 3);
+  assert.equal(en.match(/Research interests/g).length, 1);
+  assert.ok(en.indexOf('Sam') < en.indexOf('Robin') && en.indexOf('Robin') < en.indexOf('Alex'));
+  assert.match(en, /Undergraduate Researchers/);
+  assert.match(en, /Speech, Vision/);
+  assert.match(ko, /학부연구생[\s\S]*샘[\s\S]*관심 연구 분야[\s\S]*음성, 시각/);
+  assert.doesNotMatch(en, /[가-힣]|Extended research bio|sample|<img|directory-email/);
+  assert.doesNotMatch(ko, /Sam|Research interests|Vision/);
+});
+
+test('Only supplied public contact and photo fields are displayed', () => {
+  const list = parseCollection('members', [
+    { name: 'Example', position: 'Ph.D. Student', photo: 'example.webp', email: 'lab@example.org' },
+    { name: 'Second', position: 'Ph.D. Student', email: 'second [at] example.org' }
+  ]);
+  const html = memberDirectory(list, english => english);
+  assert.equal(html.match(/<img/g).length, 1);
+  assert.match(html, /images\/members\/example\.webp/);
+  assert.match(html, /lab \[at\] example.org/);
+  assert.match(html, /second \[at\] example.org/);
+  assert.doesNotMatch(html, /@|directory-label/);
 });

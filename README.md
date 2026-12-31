@@ -44,10 +44,8 @@ Only publish approved information and photos. The full commit history is public.
     "자연어처리",
     "기계 번역"
   ],
-  "research_en": "Describe your research in one or two sentences.",
-  "research_ko": "현재 연구를 한두 문장으로 소개하세요.",
   "photo": "",
-  "papers": []
+  "email": ""
 }
 ```
 
@@ -55,9 +53,13 @@ Keep Dave’s entry first. Add one topic per line to `interests_en` and its tran
 
 데이브의 프로필은 첫 번째에 유지하세요. `interests_en`과 `interests_ko`에 관심 연구 분야를 같은 순서로 한 줄에 하나씩 적으세요. 두 목록을 모두 `[]`로 두면 이 항목은 표시되지 않습니다. 영문과 국문이 같으면 `interests`만 사용해도 됩니다.
 
-Use `research_en` and `research_ko` for a short description. Put the IDs of papers you coauthored in `papers`, for example `["example-paper-2026"]`. Upload a portrait to [images/members](images/members) and use only the filename in `photo`.
+Profiles with the same position appear together. Each entry shows the member’s name and interests in the selected language. The directory omits biographies and paper lists. Papers remain on the [Publications page](https://bufs-nlp-lab.github.io/bufs-nlp-lab/#publications).
 
-연구 소개는 `research_en`과 `research_ko`에 작성하세요. `papers`에는 본인이 참여한 논문의 `id`만 입력하세요. 사진은 [images/members](images/members)에 올리고 `photo`에 파일명만 적으세요.
+직위가 같은 구성원은 한 그룹으로 표시됩니다. 선택한 언어로 이름과 관심 연구 분야가 표시됩니다. 구성원 목록에서는 연구 소개와 논문 목록을 생략하며 논문은 [논문 페이지](https://bufs-nlp-lab.github.io/bufs-nlp-lab/#publications)에서 확인할 수 있습니다.
+
+Photos and email addresses are optional. Upload an approved portrait to [images/members](images/members) and enter its filename in `photo`. Only add an address approved for public display, using the format `name [at] example.org`. The repository is public.
+
+사진과 이메일은 선택 사항입니다. 공개 동의를 받은 사진을 [images/members](images/members)에 올리고 `photo`에 파일명을 적으세요. 저장소는 공개되어 있으므로 공개에 동의한 이메일만 `name [at] example.org` 형식으로 입력하세요.
 
 <a id="alumni"></a>
 
@@ -127,9 +129,9 @@ Use a unique, stable `id` beginning with a lowercase letter and containing only 
 
 영문 소문자로 시작하고 소문자, 숫자, 하이픈만 포함하는 고유한 `id`를 사용하세요. 논문은 연도별로 분류되며 같은 연도 안에서는 파일에 적힌 순서대로 표시됩니다. 학술대회 논문은 `conference`, 학술지 논문은 `journal`로 지정하세요. 학술지의 권과 호는 `volume`과 `issue`에 적으세요.
 
-If both languages share a title or author list, use `title` or `authors` once. Add the paper link in `url`, a direct PDF link in `pdf_url`, and `"award": true` for an Outstanding Paper Award. Add the paper ID to each author’s member profile.
+If both languages share a title or author list, use `title` or `authors` once. Add the paper link in `url`, a direct PDF link in `pdf_url`, and `"award": true` for an Outstanding Paper Award.
 
-제목이나 저자 명단이 두 언어에서 같으면 `title` 또는 `authors`로 한 번만 작성하세요. 논문 링크는 `url`, PDF 링크는 `pdf_url`에 입력하세요. 우수논문상 수상작에는 `"award": true`를 추가하세요. 참여한 구성원의 프로필에도 논문 ID를 추가하세요.
+제목이나 저자 명단이 두 언어에서 같으면 `title` 또는 `authors`로 한 번만 작성하세요. 논문 링크는 `url`, PDF 링크는 `pdf_url`에 입력하세요. 우수논문상 수상작에는 `"award": true`를 추가하세요.
 
 <a id="projects"></a>
 
@@ -199,16 +201,14 @@ Upload approved photos to [images/gallery](images/gallery) and enter the exact f
 
 ## Site design · 디자인
 
-[style.css](css/style.css) groups rules by section. Search for `Colors, page width and base styles` to edit the palette or `Member profiles and selected publications` for profile layout. Change the value in the existing rule.
+[style.css](css/style.css) groups rules by section. Search for `Colors, page width and base styles` to edit the palette or `Current member directory` for profile layout. Change the value in the existing rule.
 
-[스타일시트](css/style.css)에서 색상은 `Colors, page width and base styles`, 구성원 배치는 `Member profiles and selected publications`를 검색해 해당 설정값을 수정하세요.
+[스타일시트](css/style.css)에서 색상은 `Colors, page width and base styles`, 구성원 배치는 `Current member directory`를 검색해 해당 설정값을 수정하세요.
 
 ```css
-.member-interests ul {
-  display: grid;
-  gap: 8px;
-  list-style: none;
-  padding: 0;
+.directory-topics {
+  line-height: 1.55;
+  text-wrap: pretty;
 }
 ```
 

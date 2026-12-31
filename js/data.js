@@ -53,6 +53,7 @@ function member(row) {
     name: bilingual(row, 'name'),
     role: bilingual(row, 'position'),
     interests: researchInterests(row),
+    email: text(row.email || '').replace(/\s*(?:@|\[at\])\s*/i, ' [at] '),
     research: bilingual(row, 'research', ''),
     photo: row.photo ? image(row.photo, 'members') : '',
     papers: papers.map(slug)
