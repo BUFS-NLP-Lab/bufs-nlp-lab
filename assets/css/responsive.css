@@ -181,11 +181,6 @@
   .kicker {
     font-size: .78rem;
     letter-spacing: .065em;
-    gap: 8px;
-  }
-
-  .kicker:before {
-    width: 20px;
   }
 
   .intro p {

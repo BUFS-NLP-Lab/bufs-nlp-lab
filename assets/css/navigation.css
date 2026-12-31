@@ -238,18 +238,10 @@ a[role=link] {
   font-size: .875rem;
   display: flex;
   align-items: center;
-  gap: 12px;
   font-weight: 650;
   letter-spacing: .12em;
   text-transform: uppercase;
   line-height: 1.5;
-}
-
-.kicker:before {
-  content: "";
-  width: 34px;
-  height: 2px;
-  background: var(--accent);
 }
 
 h1,
