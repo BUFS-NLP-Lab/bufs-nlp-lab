@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-10",
+    "title_en": "Two papers at HCLT 2026",
+    "title_ko": "HCLT 2026 논문 2편 발표",
+    "text_en": "explore how to read handwritten Korean and identify learners’ grammatical errors.",
+    "text_ko": "— 학습자가 쓴 표현을 보존하는 필기체 인식과 단계적 검증을 통한 문법 오류 진단·교정을 다뤘습니다.",
+    "target": "publications/2026"
+  },
+  {
+    "date": "2026-05",
+    "title_en": "The BUFS AI Bootcamp",
+    "title_ko": "부산외대 AI 부트캠프",
+    "text_en": "began training students in multilingual AI with industry partners.",
+    "text_ko": "가 기업과 함께 다국어 AI 실무 교육을 시작했습니다.",
+    "target": "projects/bootcamp"
+  },
+  {
+    "date": "2025-10",
+    "title_en": "Outstanding Paper Award at HCLT 2025",
+    "title_ko": "HCLT 2025 우수논문상 수상",
+    "text_en": "for our work on a multilingual chatbot for international students.",
+    "text_ko": "— 외국인 유학생 지원 챗봇을 위한 다국어 멀티턴 데이터셋 연구가 선정됐습니다.",
+    "target": "publications/chatbot"
+  },
+  {
+    "date": "2025-10",
+    "title_en": "Two more HCLT 2025 papers",
+    "title_ko": "HCLT 2025 논문 2편 추가 발표",
+    "text_en": "cover information extraction from seafood invoices and multilingual hate speech detection.",
+    "text_ko": "— 수산물 인보이스 정보 추출과 다국어 혐오표현 탐지 연구를 소개했습니다.",
+    "target": "publications/2025"
+  },
+  {
+    "date": "2025-05",
+    "title_en": "BUFS joined an industry project",
+    "title_ko": "수산물 견적서 검증 과제 참여",
+    "text_en": "to check information in seafood quotations across different document layouts.",
+    "text_ko": "— 형식이 다른 문서에서 같은 의미의 항목을 추출하고 연결하는 연구를 시작했습니다.",
+    "target": "projects/quotes"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bootcamp",
+    "period": "2026.03 – 2031.02",
+    "title_en": "BUFS AI Bootcamp",
+    "title_ko": "부산외국어대학교 AI 부트캠프",
+    "description_en": "Professor Ryu leads a university program where students work with industry mentors on multilingual AI projects. Training began in May 2026.",
+    "description_ko": "류법모 교수가 사업단장을 맡은 교육 사업입니다. 2026년 5월 교육을 시작했으며 학생들은 기업 멘토와 함께 다국어 AI 프로젝트를 수행합니다.",
+    "partner_en": "Ministry of Education and Korea Institute for Advancement of Technology",
+    "partner_ko": "교육부 · 한국산업기술진흥원",
+    "url": "https://iseas.bufs.ac.kr/bbs/board.php?bo_table=bufs_movement&wr_id=1431",
+    "url_type": "news"
+  },
+  {
+    "id": "quotes",
+    "period": "2025.05 – 2025.10",
+    "title_en": "Checking seafood quotations across document formats",
+    "title_ko": "비정형 수산 견적서 검증",
+    "description_en": "BUFS worked with an industry partner to extract information from quotations and match fields by meaning so that different document formats could be checked consistently.",
+    "description_ko": "부산외국어대학교와 링스업은 형식이 다른 수산물 견적서에서 정보를 추출하고 의미가 같은 항목을 연결해 검증하는 서비스를 개발했습니다.",
+    "partner_en": "Busan Techno Park",
+    "partner_ko": "부산테크노파크",
+    "url": "https://sites.google.com/site/pummoryu/projects",
+    "url_type": "project"
+  },
+  {
+    "id": "mapping",
+    "period": "2024.04 – 2024.11",
+    "title_en": "Linking fisheries and food data",
+    "title_ko": "수산·식품 데이터 연계",
+    "description_en": "The project mapped terms across multiple levels of a domain ontology to connect structured records with information in free text.",
+    "description_ko": "여러 단계의 온톨로지를 활용해 수산·식품 분야의 정형 데이터와 비정형 문서에 쓰인 용어를 연결하는 기술을 연구했습니다.",
+    "partner_en": "Busan Techno Park",
+    "partner_ko": "부산테크노파크",
+    "url": "https://sites.google.com/site/pummoryu/projects",
+    "url_type": "project"
+  },
+  {
+    "id": "prompts",
+    "period": "2023.03 – 2023.05",
+    "title_en": "Prompt datasets for large language models",
+    "title_ko": "초거대 언어 모델 학습용 프롬프트 데이터 구축",
+    "description_en": "Professor Ryu led a project to build a collection of prompts for training large language models.",
+    "description_ko": "류법모 교수가 연구책임자를 맡아 초거대 언어 모델 학습에 쓰이는 프롬프트 데이터를 구축했습니다.",
+    "partner_en": "NCSOFT",
+    "partner_ko": "엔씨소프트",
+    "url": "https://sites.google.com/site/pummoryu/projects",
+    "url_type": "project"
+  }
+]

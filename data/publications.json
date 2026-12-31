@@ -1,0 +1,819 @@
+[
+  {
+    "id": "verification",
+    "year": 2026,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Process-Reward-Guided Stepwise Verification for Grammatical Error Diagnosis and Correction in Korean Handwritten Text",
+    "title_ko": "과정 보상 기반 단계적 검증을 통한 한국어 손글씨 문법 오류 진단 및 교정",
+    "authors_en": [
+      "Dave Maxuell",
+      "Mun-Gi Jeon",
+      "Felicia Angel Wijaya",
+      "Ji-Yeong Oh",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "맥슈웰 데이브",
+      "전문기",
+      "위자야 펠리시아 엔젤",
+      "오지영",
+      "류법모"
+    ],
+    "event_en": "38th Annual Conference on Human and Language Technology",
+    "event_ko": "제38회 한글 및 한국어 정보처리 학술대회",
+    "date_en": "Oct 7–8, 2026",
+    "date_ko": "2026. 10. 7–8.",
+    "location_en": "Wyndham Grand Busan",
+    "location_ko": "윈덤 그랜드 부산",
+    "url": "https://sites.google.com/view/hclt2026/프로그램",
+    "url_type": "program",
+    "summary_en": "A vision-language model transcribes handwritten Korean, reconstructs the intended sentence, and diagnoses grammatical errors. The study compares three training strategies, including one that rewards individual verification steps.",
+    "summary_ko": "비전·언어 모델로 한국어 손글씨를 전사하고 기준 문장을 복원한 뒤 문법 오류를 진단합니다. 검증 단계마다 보상을 주는 방법을 포함해 세 가지 학습 전략을 비교했습니다."
+  },
+  {
+    "id": "preservation",
+    "year": 2026,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Synthetic Data Construction and VLM Over-Correction Mitigation for Preserving Learner Errors in Korean Handwriting Recognition",
+    "title_ko": "한국어 필기체 인식에서 학습자 오류 표현 보존을 위한 합성 데이터 구축 및 VLM 과교정 완화",
+    "authors_en": [
+      "Mun-Gi Jeon",
+      "Dave Maxuell",
+      "Felicia Angel Wijaya",
+      "Ji-Yeong Oh",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "전문기",
+      "맥슈웰 데이브",
+      "펠리시아 위자야",
+      "오지영",
+      "류법모"
+    ],
+    "event_en": "38th Annual Conference on Human and Language Technology",
+    "event_ko": "제38회 한글 및 한국어 정보처리 학술대회",
+    "date_en": "Oct 7–8, 2026",
+    "date_ko": "2026. 10. 7–8.",
+    "location_en": "Wyndham Grand Busan",
+    "location_ko": "윈덤 그랜드 부산",
+    "url": "https://koreascience.kr/article/CFKO202630057630354.page?lang=ko",
+    "summary_en": "When a model silently fixes a spelling error during transcription, a teacher loses evidence of what the learner wrote. This study uses synthetic handwriting to investigate how to preserve those errors during recognition.",
+    "summary_ko": "필기체 인식 과정에서 모델이 맞춤법을 미리 고치면 교사는 학습자가 실제로 쓴 표현을 확인하기 어렵습니다. 합성 손글씨 데이터를 활용해 인식 단계의 과교정을 줄이는 방법을 연구했습니다."
+  },
+  {
+    "id": "bhutan",
+    "year": 2025,
+    "type": "journal",
+    "venue": "IDCR",
+    "title": "Exploring implementation strategies for ICT in education in developing countries: A case of Bhutan",
+    "authors": [
+      "Yoonjung Hwang",
+      "Moon Suk Hong",
+      "Pum-Mo Ryu",
+      "Gahyung Kim"
+    ],
+    "event": "International Development and Cooperation Review",
+    "date_en": "Dec 2025",
+    "date_ko": "2025. 12.",
+    "volume": "17",
+    "issue": "4",
+    "pages": "65–79",
+    "url": "https://doi.org/10.32580/idcr.2025.17.4.65"
+  },
+  {
+    "id": "invoice",
+    "year": 2025,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Information Extraction System for Unstructured Fishery Product Invoices using Semantic Schema and Domain Knowledge",
+    "title_ko": "의미 기반 스키마 및 도메인 지식을 활용한 비정형 수산물 인보이스 정보 추출 시스템",
+    "authors_en": [
+      "Mun-Gi Jeon",
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "전문기",
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 1–2, 2025",
+    "date_ko": "2025. 10. 1–2.",
+    "location_en": "Daejeon Convention Center (DCC)",
+    "location_ko": "대전 DCC",
+    "pages": "307–312",
+    "url": "https://koreascience.kr/article/CFKO202533043220794.page",
+    "summary_en": "The system uses knowledge of the seafood trade to identify corresponding fields across invoices with different layouts and organize them into a common format.",
+    "summary_ko": "수산물 거래 용어와 항목 간의 의미 관계를 활용해 양식이 다른 인보이스에서 같은 의미의 항목을 찾고 공통 형식으로 정리합니다."
+  },
+  {
+    "id": "labels",
+    "year": 2025,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Mitigating Data Scarcity by Language-Label in Multilingual Multi-Label Hate Speech Detection",
+    "title_ko": "다국어 다중레이블 혐오표현 탐지에서 언어-레이블 데이터 희소성 개선",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 1–2, 2025",
+    "date_ko": "2025. 10. 1–2.",
+    "location_en": "Daejeon Convention Center (DCC)",
+    "location_ko": "대전 DCC",
+    "pages": "454–459",
+    "url": "https://koreascience.kr/article/CFKO202533839627438.page",
+    "summary_en": "The study examines how to train a multilingual hate speech detector when some language and label combinations have very few examples.",
+    "summary_ko": "언어와 레이블의 특정 조합에 학습 사례가 부족한 상황에서 다국어 혐오표현 탐지 모델을 학습하는 방법을 연구했습니다."
+  },
+  {
+    "id": "chatbot",
+    "year": 2025,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Building Multilingual Multi-turn Dataset for International Students Assisting Chatbot",
+    "title_ko": "외국인 유학생 지원 챗봇을 위한 다국어 멀티턴 데이터셋 구축 및 활용",
+    "authors_en": [
+      "Dave Maxuell",
+      "Sungwon Lim",
+      "Robert Sweetha Malar",
+      "Doliev Jasurbek",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "맥슈웰 데이브",
+      "임성원",
+      "로버트 수위타 말라르",
+      "돌리예브 자수르벡",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 1–2, 2025",
+    "date_ko": "2025. 10. 1–2.",
+    "location_en": "Daejeon Convention Center (DCC)",
+    "location_ko": "대전 DCC",
+    "pages": "498–503",
+    "award": true,
+    "url": "https://sites.google.com/view/hclt-2025/프로그램",
+    "url_type": "program",
+    "summary_en": "The team turned university rules and guidance on banking, insurance, and student life into conversations in Korean, English, and Uzbek. The resulting dataset supports a chatbot that can handle follow-up questions from international students.",
+    "summary_ko": "학칙과 금융, 보험, 생활 지원 안내문을 바탕으로 한국어·영어·우즈베크어 대화 데이터를 구축했습니다. 유학생의 후속 질문에도 답할 수 있도록 이 데이터를 다국어 챗봇에 적용했습니다."
+  },
+  {
+    "id": "hate-multitask",
+    "year": 2025,
+    "type": "journal",
+    "venue": "JDCA",
+    "title_en": "Class imbalance mitigation and multi-task learning for multilingual hate speech detection",
+    "title_ko": "다국어 혐오표현 탐지를 위한 클래스 불균형 개선 및 멀티태스크 학습",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Journal of D-Culture Archives",
+    "event_ko": "디지털문화아카이브지",
+    "date_en": "Oct 2025",
+    "date_ko": "2025. 10.",
+    "volume": "8",
+    "issue": "2",
+    "pages": "215–237",
+    "url": "https://doi.org/10.23089/jdca.2025.8.2.010",
+    "show_original": true
+  },
+  {
+    "id": "ptuning",
+    "year": 2025,
+    "type": "conference",
+    "venue": "KIIT",
+    "title_en": "Generating Korean Language Learning Questions with P-Tuning v2 and Exploring Data Augmentation",
+    "title_ko": "P-Tuning v2 기반 한국어 교육 문항 자동 생성과 데이터 증강 가능성 탐색",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Korean Institute of Information Technology Summer Conference",
+    "event_ko": "한국정보기술학회 하계 종합학술대회",
+    "date_en": "Jun 12–14, 2025",
+    "date_ko": "2025. 6. 12–14.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12288528",
+    "show_original": true
+  },
+  {
+    "id": "reading-evaluation",
+    "year": 2024,
+    "type": "conference",
+    "venue": "KIIT",
+    "title_en": "Evaluating an LLM-Based System for Generating Inferential Reading Questions in Korean",
+    "title_ko": "LLM 기반 한국어 추론적 읽기 문제 자동 생성 시스템 성능 평가",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Korean Institute of Information Technology Fall Conference",
+    "event_ko": "한국정보기술학회 추계 종합학술대회",
+    "date_en": "Nov 21–23, 2024",
+    "date_ko": "2024. 11. 21–23.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025082",
+    "show_original": true
+  },
+  {
+    "id": "reading-system",
+    "year": 2024,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Generating Inferential Reading Questions for Learners of Korean with Large Language Models",
+    "title_ko": "LLM을 활용한 한국어 학습자 대상 추론적 읽기 문제 자동생성 시스템",
+    "authors_en": [
+      "Sungwon Lim",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "임성원",
+      "류법모"
+    ],
+    "event_en": "Joint Conference on Human and Language Technology and Korean Corpus Linguistics",
+    "event_ko": "한글 및 한국어 정보처리 & 한국코퍼스언어학회 공동 학술대회",
+    "date_en": "Oct 11–12, 2024",
+    "date_ko": "2024. 10. 11–12.",
+    "pages": "280–285",
+    "url": "https://sung1lim.github.io/publication/2024-10-01-llm-korean-reading-hclt",
+    "show_original": true
+  },
+  {
+    "id": "import-volume",
+    "year": 2024,
+    "type": "conference",
+    "venue": "KSAI",
+    "title": "The Integration of Imported Fishery Data and Analysis of Import Volume Fluctuations using Machine Learning",
+    "authors": [
+      "Sung Won Lim",
+      "Pum Mo Ryu"
+    ],
+    "event_en": "Korean Society of Artificial Intelligence Summer Conference",
+    "event_ko": "한국인공지능학회 하계학술대회",
+    "date_en": "Aug 15–17, 2024",
+    "date_ko": "2024. 8. 15–17.",
+    "pages": "",
+    "url": "https://aiassociation.kr/data/%5B%ED%95%A9%EB%B3%B8%5D%20%ED%95%9C%EA%B5%AD%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%ED%95%99%ED%9A%8C-2024%20%ED%95%98%EA%B3%84%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C%20%EB%85%BC%EB%AC%B8%EC%A7%91.pdf#page=75",
+    "url_type": "proceedings"
+  },
+  {
+    "id": "lexical-semantics",
+    "year": 2022,
+    "type": "conference",
+    "venue": "Bilingualism",
+    "title_en": "Teaching Korean Vocabulary through Automatic Lexical Semantic Analysis: An Interdisciplinary Study",
+    "title_ko": "자동 어휘의미 분석 기반 한국어 어휘 교육 서비스: 학제간 융합 연구",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "45th National Conference of the Korean Society of Bilingualism",
+    "event_ko": "이중언어학회 제45차 전국학술대회 논문집",
+    "date_en": "Nov 12, 2022",
+    "date_ko": "2022. 11. 12.",
+    "location_en": "Online",
+    "location_ko": "온라인",
+    "pages": "181–196",
+    "url": "https://drive.google.com/drive/u/0/folders/1vfssNjOFkMv94HUTUEpPW3RnpQZ2yogu",
+    "url_type": "materials",
+    "venue_url": "http://www.korbiling.com/board01/view.asp?key=17451&Page=1",
+    "show_original": true
+  },
+  {
+    "id": "metaverse",
+    "year": 2022,
+    "type": "conference",
+    "venue": "Multicultural Education",
+    "title_en": "Using Metaverse Platforms in Education: A Case Study at Busan University of Foreign Studies",
+    "title_ko": "메타버스 플랫폼의 교육적 활용: 부산외대 사례를 중심으로",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "First Conference on Multicultural Society and Education",
+    "event_ko": "다문화사회와 교육연구학회 제1차 학술대회",
+    "date_en": "May 21, 2022",
+    "date_ko": "2022. 5. 21.",
+    "location_en": "Online",
+    "location_ko": "온라인",
+    "pages": "",
+    "url": "",
+    "venue_url": "https://ims.bufs.ac.kr/",
+    "show_original": true
+  },
+  {
+    "id": "hantonge-mobile",
+    "year": 2022,
+    "type": "journal",
+    "venue": "JDCA",
+    "title_en": "The Teaching and Learning Methods of Korean Language for Mobile Learning Focusing on the ‘HanTongE’ Mobile Application",
+    "title_ko": "모바일 러닝을 위한 한국어 교수·학습 방안 -‘한통이’ 모바일 애플리케이션을 중심으로-",
+    "authors_en": [
+      "Jihye Son",
+      "Kang Hyun Ju",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "손지혜",
+      "강현주",
+      "류법모"
+    ],
+    "event_en": "Journal of D-Culture Archives",
+    "event_ko": "디지털문화아카이브지",
+    "date_en": "May 2022",
+    "date_ko": "2022. 5.",
+    "volume": "5",
+    "issue": "1",
+    "pages": "133–155",
+    "url": "https://doi.org/10.23089/jdca.2022.5.1.008",
+    "venue_url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/323466/artclView.do",
+    "pdf_url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/283017/download.do",
+    "show_original": true
+  },
+  {
+    "id": "activation",
+    "year": 2021,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Comparing Activation Functions for Intent Classification and Named Entity Recognition in Korean Chatbots",
+    "title_ko": "한국어 챗봇에서 의도 분류와 개체명 인식 모듈의 활성화 함수 성능 비교",
+    "authors": [
+      "임재순",
+      "박진우",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date_en": "Dec 2021",
+    "date_ko": "2021. 12.",
+    "pages": "1288–1290",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11036022",
+    "show_original": true
+  },
+  {
+    "id": "syntax-annotation",
+    "year": 2021,
+    "type": "journal",
+    "venue": "JKIIT",
+    "title_en": "Semi-Automatic Construction of Korean Morpho-syntactically Annotated Corpus using Automatic Analyzers & Linguistic Rules",
+    "title_ko": "자동분석기와 언어규칙 기반 한국어 형태-구문 부착 말뭉치 반자동 구축 방법",
+    "authors_en": [
+      "Pum-Mo Ryu",
+      "Hyo-Jung Oh"
+    ],
+    "authors_ko": [
+      "류법모",
+      "오효정"
+    ],
+    "event_en": "Journal of Korean Institute of Information Technology",
+    "event_ko": "한국정보기술학회논문지",
+    "date_en": "Aug 2021",
+    "date_ko": "2021. 8.",
+    "volume": "19",
+    "issue": "8",
+    "pages": "17–26",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10594603",
+    "show_original": true
+  },
+  {
+    "id": "graph-interface",
+    "year": 2021,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Implementing a Frame-Based Graph Database Interface",
+    "title_ko": "프레임 기반 그래프 데이터베이스 인터페이스 구현",
+    "authors": [
+      "임재순",
+      "이문경",
+      "류법모",
+      "임철수"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date_en": "Jun 2021",
+    "date_ko": "2021. 6.",
+    "pages": "1589–1591",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10583371",
+    "show_original": true
+  },
+  {
+    "id": "hantonge-vocabulary",
+    "year": 2020,
+    "type": "journal",
+    "venue": "Cogito",
+    "title_en": "HanTongE: Word Translation Service Based on Natural Language Processing",
+    "title_ko": "한통이: 자연언어처리 기반 다국어 어휘대역 서비스",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "Cogito, Institute of Humanities, Pusan National University",
+    "event_ko": "코기토(부산대학교 인문학연구소)",
+    "date_en": "Jun 2020",
+    "date_ko": "2020. 6.",
+    "issue": "91",
+    "pages": "51–81",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09364514",
+    "show_original": true
+  },
+  {
+    "id": "pos-integration",
+    "year": 2020,
+    "type": "journal",
+    "venue": "KIISE",
+    "title_en": "Unified Methodology of Multiple POS Taggers for Large-scale Korean Linguistic GS Set Construction",
+    "title_ko": "대용량 표준 말뭉치 구축을 위한 다수 형태소 분석 결과 통합 방법론",
+    "authors": [
+      "김태영",
+      "류법모",
+      "김한샘",
+      "오효정"
+    ],
+    "event_en": "Journal of KIISE",
+    "event_ko": "정보과학회논문지",
+    "date_en": "Jun 2020",
+    "date_ko": "2020. 6.",
+    "volume": "47",
+    "issue": "6",
+    "pages": "596–602",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09353168",
+    "show_original": true
+  },
+  {
+    "id": "question-frames",
+    "year": 2020,
+    "type": "journal",
+    "venue": "JKIIT",
+    "title_en": "A Study on the Semantic Frame Representation of Natural Language Question for Knowledge Base Question and Answering",
+    "title_ko": "지식베이스 질의응답을 위한 자연언어 질문의 시맨틱 프레임 구조 표현 방법 연구",
+    "authors_en": [
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "류법모"
+    ],
+    "event_en": "Journal of Korean Institute of Information Technology",
+    "event_ko": "한국정보기술학회논문지",
+    "date_en": "Mar 2020",
+    "date_ko": "2020. 3.",
+    "volume": "18",
+    "issue": "3",
+    "pages": "39–48",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09319951",
+    "show_original": true
+  },
+  {
+    "id": "morph-corpus",
+    "year": 2019,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Semi-Automatic Construction of a Morphologically Annotated Korean Corpus Using Multiple Analyzers and Linguistic Rules",
+    "title_ko": "복수 언어 분석기와 언어규칙 기반 한국어 형태소 부착 말뭉치 반자동 구축",
+    "authors": [
+      "이준우",
+      "한솔",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date_en": "Dec 2019",
+    "date_ko": "2019. 12.",
+    "pages": "431–433",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09301611",
+    "show_original": true
+  },
+  {
+    "id": "induction-motor",
+    "year": 2019,
+    "type": "journal",
+    "venue": "JAITC",
+    "title": "Study on the Analysis Error by Transverse Edge Effect of Flat Type Linear Induction Motor",
+    "authors": [
+      "Sung Gu Lee",
+      "Pum-Mo Ryu"
+    ],
+    "event": "Journal of Advanced Information Technology and Convergence",
+    "date_en": "Dec 2019",
+    "date_ko": "2019. 12.",
+    "volume": "9",
+    "issue": "2",
+    "pages": "107–113",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09286096"
+  },
+  {
+    "id": "parsed-corpus",
+    "year": 2019,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Semi-Automatic Treebank Construction Using Multiple Language Analyzers and Linguistic Rules",
+    "title_ko": "다중 언어분석기 및 언어규칙 기반 반자동 구문분석 말뭉치 구축",
+    "authors": [
+      "최진혁",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 학술발표논문집",
+    "date_en": "Jun 2019",
+    "date_ko": "2019. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "628–630",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763276",
+    "show_original": true
+  },
+  {
+    "id": "sejong",
+    "year": 2019,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Semi-Automatic Generation of a Universal Dependencies Corpus from the Sejong Constituency Treebank",
+    "title_ko": "세종구구조말뭉치 기반 Universal Dependency 말뭉치 반자동 생성 연구",
+    "authors": [
+      "원혜진",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 학술발표논문집",
+    "date_en": "Jun 2019",
+    "date_ko": "2019. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "545–547",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763248",
+    "show_original": true
+  },
+  {
+    "id": "hantonge-teaching",
+    "year": 2019,
+    "type": "journal",
+    "venue": "JTS",
+    "title": "Study on the Teaching Methods for Korean as a Foreign Language by using Mobile Apps focusing on ‘HanTongE’: A Multilingual Vocabulary Translation App",
+    "authors": [
+      "Jihye Son",
+      "Pum-Mo Ryu"
+    ],
+    "event": "The Journal of Transdisciplinary Studies",
+    "date_en": "Jun 2019",
+    "date_ko": "2019. 6.",
+    "volume": "3",
+    "issue": "1",
+    "pages": "19–33",
+    "kci_candidate": true,
+    "url": "https://journal.kci.go.kr/jts/archive/articleView?artiId=ART002657334",
+    "venue_url": "http://jts.jams.or.kr/"
+  },
+  {
+    "id": "hantonge-content",
+    "year": 2019,
+    "type": "journal",
+    "venue": "JDCA",
+    "title_en": "Developing Korean Language Learning Materials for Mobile Apps: The HanTongE Multilingual Vocabulary Translation App",
+    "title_ko": "모바일앱 활용을 위한 한국어 교육 콘텐츠 개발 연구 - 다국어 어휘대역 앱 ‘한통이’를 중심으로 -",
+    "authors_en": [
+      "Jihye Son",
+      "Pum-Mo Ryu"
+    ],
+    "authors_ko": [
+      "손지혜",
+      "류법모"
+    ],
+    "event_en": "Journal of D-Culture Archives",
+    "event_ko": "디지털문화아카이브지",
+    "date_en": "Apr 2019",
+    "date_ko": "2019. 4.",
+    "volume": "2",
+    "issue": "1",
+    "pages": "15–27",
+    "url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/282858/download.do",
+    "url_type": "pdf",
+    "venue_url": "https://cultalab.chonbuk.ac.kr/bbs/cultalab/5149/323457/artclView.do",
+    "show_original": true
+  },
+  {
+    "id": "word-spacing",
+    "year": 2018,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "A Hybrid Korean Word Spacing Module Using Eojeol and Morpheme Dictionaries and Heuristics",
+    "title_ko": "어절사전 및 형태소사전과 휴리스틱 방법을 이용한 Hybrid 한국어 띄어쓰기 모듈",
+    "authors": [
+      "박찬준",
+      "최진혁",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 학술발표논문집",
+    "date_en": "Dec 2018",
+    "date_ko": "2018. 12.",
+    "pages": "1774–1776",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07614089",
+    "show_original": true
+  },
+  {
+    "id": "two-stage",
+    "year": 2018,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "A Two-Stage Korean Compound Noun Decomposer",
+    "title_ko": "2단계 한국어 복합명사 분해기",
+    "authors": [
+      "박찬준",
+      "류법모"
+    ],
+    "event_en": "30th Annual Conference on Human and Language Technology",
+    "event_ko": "제30회 한글 및 한국어 정보처리 학술대회 논문집",
+    "date_en": "Oct 2018",
+    "date_ko": "2018. 10.",
+    "location_en": "Korea University, Seoul",
+    "location_ko": "서울, 고려대학교",
+    "pages": "495–497",
+    "url": "https://koreascience.kr/article/CFKO201832073078891.pdf",
+    "url_type": "pdf",
+    "show_original": true
+  },
+  {
+    "id": "spacing-challenge",
+    "year": 2018,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Word Spacing Error Correction and Compound Noun Decomposition: Overview of the 2018 Language Processing Challenge",
+    "title_ko": "자동띄어쓰기 오류 수정 및 복합명사 분해 개요: 2018 차세정 언어처리 경진대회",
+    "authors": [
+      "최진혁",
+      "류법모",
+      "오효정"
+    ],
+    "event_en": "30th Annual Conference on Human and Language Technology",
+    "event_ko": "제30회 한글 및 한국어 정보처리 학술대회 논문집",
+    "date_en": "Oct 2018",
+    "date_ko": "2018. 10.",
+    "location_en": "Korea University, Seoul",
+    "location_ko": "서울, 고려대학교",
+    "pages": "193–196",
+    "url": "https://s3.ap-northeast-2.amazonaws.com/journal-home/site/hclt/%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%86%B7.pdf#page=6",
+    "url_type": "program",
+    "show_original": true
+  },
+  {
+    "id": "dependency",
+    "year": 2018,
+    "type": "conference",
+    "venue": "HCLT",
+    "title_en": "Building a Korean Universal Dependencies Corpus with a Focus on Syntactic Relations",
+    "title_ko": "한국어 Universal Dependency 말뭉치 구축 방안 연구: 구문 관계를 중심으로",
+    "authors": [
+      "원혜진",
+      "류법모"
+    ],
+    "event_en": "30th Annual Conference on Human and Language Technology",
+    "event_ko": "제30회 한글 및 한국어 정보처리 학술대회 논문집",
+    "date_en": "Oct 2018",
+    "date_ko": "2018. 10.",
+    "location_en": "Korea University, Seoul",
+    "location_ko": "서울, 고려대학교",
+    "pages": "329–333",
+    "url": "https://s3.ap-northeast-2.amazonaws.com/journal-home/site/hclt/%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9%E1%84%80%E1%85%B3%E1%84%85%E1%85%A2%E1%86%B7.pdf#page=9",
+    "url_type": "program",
+    "show_original": true
+  },
+  {
+    "id": "dictionary",
+    "year": 2018,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Dictionary-Based Compound Noun Decomposition through Resource Expansion",
+    "title_ko": "리소스 확장을 이용한 사전 기반 복합명사 분해기",
+    "authors": [
+      "박찬준",
+      "원혜진",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date_en": "Jun 2018",
+    "date_ko": "2018. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "684–686",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07503117",
+    "show_original": true
+  },
+  {
+    "id": "spam-ham",
+    "year": 2018,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "Spam and Ham Classification Using an Ensemble of Machine Learning Algorithms",
+    "title_ko": "기계학습 알고리즘 앙상블 기법을 이용한 Spam/Ham 분류",
+    "authors": [
+      "박찬준",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date_en": "Jun 2018",
+    "date_ko": "2018. 6.",
+    "location_en": "Jeju",
+    "location_ko": "제주",
+    "pages": "2043–2045",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07503585",
+    "show_original": true
+  },
+  {
+    "id": "question-attributes",
+    "year": 2017,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Building a Wikipedia-Based Resource of Category Attributes for Question Analysis",
+    "title_ko": "질문 분석을 위한 위키피디아 기반 카테고리 별 속성 자원 구축",
+    "authors": [
+      "공태용",
+      "김민지",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date": "2017",
+    "location_en": "Busan",
+    "location_ko": "부산",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322257",
+    "show_original": true
+  },
+  {
+    "id": "answer-types",
+    "year": 2017,
+    "type": "conference",
+    "venue": "KSC",
+    "title_en": "Building a Knowledge Base to Infer Semantic Relations between Candidate Answers and Lexical Answer Types in Question Answering",
+    "title_ko": "질의응답에서 정답후보와 어휘정답유형 사이의 의미적 연관성 추론을 위한 지식베이스 구축",
+    "authors": [
+      "양성훈",
+      "정예지",
+      "류법모"
+    ],
+    "event_en": "Korea Software Congress",
+    "event_ko": "한국정보과학회 한국소프트웨어종합학술대회 논문집",
+    "date": "2017",
+    "location_en": "Busan",
+    "location_ko": "부산",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322245",
+    "show_original": true
+  },
+  {
+    "id": "myanmar-pos",
+    "year": 2017,
+    "type": "conference",
+    "venue": "KCC",
+    "title_en": "A Part-of-Speech Tagging Standard for Burmese Morphological Analysis",
+    "title_ko": "미얀마어 형태소 분석을 위한 품사 태그 표준에 관한 연구",
+    "authors": [
+      "푸쁘윙꼬",
+      "우꼬레",
+      "류법모"
+    ],
+    "event_en": "Korea Computer Congress",
+    "event_ko": "한국정보과학회 한국컴퓨터종합학술대회",
+    "date": "2017",
+    "pages": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07207763",
+    "show_original": true
+  }
+]
