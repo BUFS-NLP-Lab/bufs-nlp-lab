@@ -233,5 +233,6 @@ GitHub Pages uses **Settings → Pages → Deploy from a branch → main → / (
 ## Sources · 출처
 
 - [BUFS](https://www.bufs.ac.kr/) university mark and [campus photograph via The Eum Wiki](https://wiki.theeum.com/wiki/부산외국어대학교)
+- [BUFS square icon](https://enter.bufs.ac.kr/data/logo/favorite_mobile.png) for browser tabs · [탭 아이콘](../images/bufs-icon.png)
 - [Conference papers](https://sites.google.com/site/pummoryu/publication/domesticconference), [journal articles](https://sites.google.com/site/pummoryu/publication/domesticjournal) and [projects](https://sites.google.com/site/pummoryu/projects)
 - Local font subsets of Lato, Lora and Noto CJK. See the [font licenses](../assets/fonts).
